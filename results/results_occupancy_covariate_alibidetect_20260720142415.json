@@ -1,0 +1,337 @@
+[
+    [
+        {
+            "method": "Online Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineMaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:24:48.553775",
+            "runtime": {
+                "avg": 2.304912249247233,
+                "max": 2.3369691371917725,
+                "min": 2.2796084880828857
+            },
+            "cputime": {
+                "avg": 2.312222679666666,
+                "max": 2.3224372240000015,
+                "min": 2.307097900999999
+            },
+            "memory": {
+                "avg": 1597.078125,
+                "max": 1597.1796875,
+                "min": 1597.02734375
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.4862912893295288,
+                "co2": 0.4862912893295288,
+                "temperature": 0.4862912893295288
+            }
+        },
+        {
+            "method": "Online Least-Squares Density Difference",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineLeastSquaresDensityDifference'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:25:07.176274",
+            "runtime": {
+                "avg": 1.398633082707723,
+                "max": 1.4024989604949951,
+                "min": 1.3960814476013184
+            },
+            "cputime": {
+                "avg": 1.4021495513333353,
+                "max": 1.4063983850000028,
+                "min": 1.3986046119999997
+            },
+            "memory": {
+                "avg": 1758.30078125,
+                "max": 1758.30078125,
+                "min": 1758.30078125
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.5334931015968323,
+                "co2": 0.5334931015968323,
+                "temperature": 0.5334931015968323
+            }
+        },
+        {
+            "method": "Online Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineCramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:25:20.475730",
+            "runtime": {
+                "avg": 0.11379496256510417,
+                "max": 0.11464667320251465,
+                "min": 0.1128225326538086
+            },
+            "cputime": {
+                "avg": 0.11512505866666818,
+                "max": 0.11585464799999556,
+                "min": 0.11472852600000749
+            },
+            "memory": {
+                "avg": 1785.49609375,
+                "max": 1785.49609375,
+                "min": 1785.49609375
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": -0.9584702253341675,
+                "co2": 12.332945823669434,
+                "temperature": 18.19699478149414
+            }
+        },
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.alibi.ChiSquareTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:25:36.998474",
+            "runtime": {
+                "avg": 1.5073925654093425,
+                "max": 1.5254778861999512,
+                "min": 1.488297462463379
+            },
+            "cputime": {
+                "avg": 1.4818721429999993,
+                "max": 1.4922801400000054,
+                "min": 1.4718975239999992
+            },
+            "memory": {
+                "avg": 1793.6263020833333,
+                "max": 1793.74609375,
+                "min": 1793.5546875
+            },
+            "functional": {
+                "measured": true,
+                "co2": false,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 5.724821090698242,
+                "co2": 45829.88671875,
+                "temperature": 44701.31640625
+            }
+        },
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.alibi.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:25:37.539119",
+            "runtime": {
+                "avg": 0.007984399795532227,
+                "max": 0.008491754531860352,
+                "min": 0.007691621780395508
+            },
+            "cputime": {
+                "avg": 0.007692988333332096,
+                "max": 0.007724408000001404,
+                "min": 0.0076760519999936605
+            },
+            "memory": {
+                "avg": 1787.55859375,
+                "max": 1787.55859375,
+                "min": 1787.55859375
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.005835338495671749,
+                "co2": 0.2458866387605667,
+                "temperature": 0.511319637298584
+            }
+        },
+        {
+            "method": "Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.alibi.CramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:25:38.146854",
+            "runtime": {
+                "avg": 0.010097742080688477,
+                "max": 0.010299444198608398,
+                "min": 0.00974893569946289
+            },
+            "cputime": {
+                "avg": 0.009751217333331397,
+                "max": 0.009782182999998668,
+                "min": 0.009700877000000219
+            },
+            "memory": {
+                "avg": 1787.6419270833333,
+                "max": 1787.64453125,
+                "min": 1787.640625
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 1314.7391357421875,
+                "co2": 282.1627502441406,
+                "temperature": 1423.0653076171875
+            }
+        },
+        {
+            "method": "Batch Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.alibi.MaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:25:45.818469",
+            "runtime": {
+                "avg": 0.6664464473724365,
+                "max": 0.6901898384094238,
+                "min": 0.6407907009124756
+            },
+            "cputime": {
+                "avg": 3.9392032786666675,
+                "max": 4.035929591000013,
+                "min": 3.8667421609999906
+            },
+            "memory": {
+                "avg": 1795.4140625,
+                "max": 1795.4140625,
+                "min": 1795.4140625
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.06900709867477417,
+                "co2": 0.06900709867477417,
+                "temperature": 0.06900709867477417
+            }
+        },
+        {
+            "method": "Least-Squares Density Difference",
+            "method_class": "<class 'd3bench.tools.alibi.LeastSquaresDensityDifference'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:25:47.020148",
+            "runtime": {
+                "avg": 0.05000146230061849,
+                "max": 0.06033515930175781,
+                "min": 0.04106307029724121
+            },
+            "cputime": {
+                "avg": 0.07468116133332121,
+                "max": 0.07789895099998034,
+                "min": 0.07223438899998769
+            },
+            "memory": {
+                "avg": 1795.671875,
+                "max": 1795.671875,
+                "min": 1795.671875
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.28927773237228394,
+                "co2": 0.28927773237228394,
+                "temperature": 0.28927773237228394
+            }
+        },
+        {
+            "method": "Mixed-Type Tabular Data",
+            "method_class": "<class 'd3bench.tools.alibi.MixedTypeTabularData'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:25:47.559345",
+            "runtime": {
+                "avg": 0.008015950520833334,
+                "max": 0.008168935775756836,
+                "min": 0.007871627807617188
+            },
+            "cputime": {
+                "avg": 0.00818850166666607,
+                "max": 0.008616168999992624,
+                "min": 0.007910084999991795
+            },
+            "memory": {
+                "avg": 1795.671875,
+                "max": 1795.671875,
+                "min": 1795.671875
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.005835338495671749,
+                "co2": 0.2458866387605667,
+                "temperature": 0.511319637298584
+            }
+        }
+    ]
+]

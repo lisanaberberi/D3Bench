@@ -1,0 +1,1143 @@
+[
+    [
+        {
+            "method": "Cumulative Sum Control Chart",
+            "method_class": "<class 'd3bench.tools.frouros.CumulativeSumControlChart'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:03.557878",
+            "runtime": {
+                "avg": 0.2019178867340088,
+                "max": 0.20429563522338867,
+                "min": 0.19977664947509766
+            },
+            "cputime": {
+                "avg": 0.20173536800000016,
+                "max": 0.2028355820000005,
+                "min": 0.20016151599999965
+            },
+            "memory": {
+                "avg": 1765.8567708333333,
+                "max": 1765.9453125,
+                "min": 1765.8125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 25
+        },
+        {
+            "method": "Geometric Moving Average",
+            "method_class": "<class 'd3bench.tools.frouros.GeometricMovingAverage'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:05.778112",
+            "runtime": {
+                "avg": 0.15021872520446777,
+                "max": 0.15095090866088867,
+                "min": 0.1495366096496582
+            },
+            "cputime": {
+                "avg": 0.15404252766666696,
+                "max": 0.15422371600000062,
+                "min": 0.1537907969999992
+            },
+            "memory": {
+                "avg": 1765.8125,
+                "max": 1765.8125,
+                "min": 1765.8125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 214
+        },
+        {
+            "method": "Page-Hinkley Test",
+            "method_class": "<class 'd3bench.tools.frouros.PageHinkleyTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:07.944526",
+            "runtime": {
+                "avg": 0.1452342669169108,
+                "max": 0.14570903778076172,
+                "min": 0.14445281028747559
+            },
+            "cputime": {
+                "avg": 0.14785549433333264,
+                "max": 0.14910541199999727,
+                "min": 0.1470652450000003
+            },
+            "memory": {
+                "avg": 1765.8138020833333,
+                "max": 1765.81640625,
+                "min": 1765.8125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 367
+        },
+        {
+            "method": "Drift Detection Method",
+            "method_class": "<class 'd3bench.tools.frouros.DriftDetectionMethod'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:11.207643",
+            "runtime": {
+                "avg": 0.3133099873860677,
+                "max": 0.31700825691223145,
+                "min": 0.31046247482299805
+            },
+            "cputime": {
+                "avg": 0.3063353010000007,
+                "max": 0.30805497300000084,
+                "min": 0.30533204900000044
+            },
+            "memory": {
+                "avg": 1765.81640625,
+                "max": 1765.81640625,
+                "min": 1765.81640625
+            },
+            "functional": {
+                "consumption": false,
+                "temp_outside": false
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "EWMA Concept Drift Detection Warning",
+            "method_class": "<class 'd3bench.tools.frouros.EWMAConceptDriftDetectionWarning'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:16.693406",
+            "runtime": {
+                "avg": 0.5302449067433676,
+                "max": 0.5325486660003662,
+                "min": 0.5289249420166016
+            },
+            "cputime": {
+                "avg": 0.5275379336666669,
+                "max": 0.5281175790000034,
+                "min": 0.5265000859999986
+            },
+            "memory": {
+                "avg": 1765.82421875,
+                "max": 1765.82421875,
+                "min": 1765.82421875
+            },
+            "functional": {
+                "consumption": false,
+                "temp_outside": false
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Early Drift Detection Method",
+            "method_class": "<class 'd3bench.tools.frouros.EarlyDriftDetectionMethod'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:17.859817",
+            "runtime": {
+                "avg": 0.06791973114013672,
+                "max": 0.0681908130645752,
+                "min": 0.06741166114807129
+            },
+            "cputime": {
+                "avg": 0.06855889066666639,
+                "max": 0.06907267900000136,
+                "min": 0.06803467699999999
+            },
+            "memory": {
+                "avg": 1765.82421875,
+                "max": 1765.82421875,
+                "min": 1765.82421875
+            },
+            "functional": {
+                "consumption": false,
+                "temp_outside": false
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Hoeffding's Drift Detection Method Test-A",
+            "method_class": "<class 'd3bench.tools.frouros.HoeffdingDriftDetectionMethodTestA'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:24.954167",
+            "runtime": {
+                "avg": 0.684908946355184,
+                "max": 0.6932134628295898,
+                "min": 0.6764504909515381
+            },
+            "cputime": {
+                "avg": 0.6825977229999983,
+                "max": 0.6862124019999989,
+                "min": 0.6804183259999981
+            },
+            "memory": {
+                "avg": 1765.82421875,
+                "max": 1765.82421875,
+                "min": 1765.82421875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 3
+        },
+        {
+            "method": "Hoeffding's Drift Detection Method Test-W",
+            "method_class": "<class 'd3bench.tools.frouros.HoeffdingDriftDetectionMethodTestW'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:30.831600",
+            "runtime": {
+                "avg": 0.5716385046641032,
+                "max": 0.5778605937957764,
+                "min": 0.5667290687561035
+            },
+            "cputime": {
+                "avg": 0.5696334670000004,
+                "max": 0.5722763569999998,
+                "min": 0.5665007150000037
+            },
+            "memory": {
+                "avg": 1765.82421875,
+                "max": 1765.82421875,
+                "min": 1765.82421875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 7
+        },
+        {
+            "method": "Reactive Drift Detection Method",
+            "method_class": "<class 'd3bench.tools.frouros.ReactiveDriftDetectionMethod'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:35.236592",
+            "runtime": {
+                "avg": 0.4212040901184082,
+                "max": 0.43961453437805176,
+                "min": 0.4006476402282715
+            },
+            "cputime": {
+                "avg": 0.42283432266666665,
+                "max": 0.4403901089999991,
+                "min": 0.40254889100000213
+            },
+            "memory": {
+                "avg": 1765.82421875,
+                "max": 1765.82421875,
+                "min": 1765.82421875
+            },
+            "functional": {
+                "consumption": false,
+                "temp_outside": false
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Adaptive Windowing",
+            "method_class": "<class 'd3bench.tools.frouros.AdaptiveWindowing'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:16:47.636686",
+            "runtime": {
+                "avg": 1.2291089693705242,
+                "max": 1.2331695556640625,
+                "min": 1.2267320156097412
+            },
+            "cputime": {
+                "avg": 1.2269105066666672,
+                "max": 1.2325750569999983,
+                "min": 1.2204572520000028
+            },
+            "memory": {
+                "avg": 1765.82421875,
+                "max": 1765.82421875,
+                "min": 1765.82421875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 279
+        },
+        {
+            "method": "Online Kolmogorov-Smirnov",
+            "method_class": "<class 'd3bench.tools.frouros.KolmogorovSmirnovWindowing'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:19:17.657441",
+            "runtime": {
+                "avg": 14.85241985321045,
+                "max": 14.955219984054565,
+                "min": 14.78717565536499
+            },
+            "cputime": {
+                "avg": 14.988009089666676,
+                "max": 15.178531753000016,
+                "min": 14.797432193000006
+            },
+            "memory": {
+                "avg": 1765.9296875,
+                "max": 1765.9296875,
+                "min": 1765.9296875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 238
+        },
+        {
+            "method": "Statistical Test of Equal Proportions Detection",
+            "method_class": "<class 'd3bench.tools.frouros.StatisticalTestEqualProportionsDetection'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:19:35.417414",
+            "runtime": {
+                "avg": 1.776473840077718,
+                "max": 1.7934651374816895,
+                "min": 1.764150857925415
+            },
+            "cputime": {
+                "avg": 1.729613372333328,
+                "max": 1.7478558840000176,
+                "min": 1.7147139029999892
+            },
+            "memory": {
+                "avg": 1765.9361979166667,
+                "max": 1765.9375,
+                "min": 1765.93359375
+            },
+            "functional": {
+                "consumption": false,
+                "temp_outside": false
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Online Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.frouros.OnlineMaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:20:01.498086",
+            "runtime": {
+                "avg": 0.01711694399515788,
+                "max": 0.023601293563842773,
+                "min": 0.004294157028198242
+            },
+            "cputime": {
+                "avg": 0.017303197666668286,
+                "max": 0.023766034000004765,
+                "min": 0.004759952000000567
+            },
+            "memory": {
+                "avg": 1765.99609375,
+                "max": 1765.99609375,
+                "min": 1765.99609375
+            },
+            "functional": null,
+            "statistic": {
+                "consumption": 0.003963373913750429,
+                "temp_outside": 0.003963373913750429
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Incremental Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.frouros.IncrementalKolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:20:01.977352",
+            "runtime": {
+                "avg": 0.0007489522298177084,
+                "max": 0.0009949207305908203,
+                "min": 0.0003046989440917969
+            },
+            "cputime": {
+                "avg": 0.0006693096666576063,
+                "max": 0.0009378339999841501,
+                "min": 0.00014336499998535146
+            },
+            "memory": {
+                "avg": 1765.99609375,
+                "max": 1765.99609375,
+                "min": 1765.99609375
+            },
+            "functional": {
+                "consumption": false,
+                "temp_outside": false
+            },
+            "statistic": {
+                "consumption": 0.319,
+                "temp_outside": 0.20600000000000002
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Bhattacharyya Distance",
+            "method_class": "<class 'd3bench.tools.frouros.BhattacharyyaDistance'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:20:13.100286",
+            "runtime": {
+                "avg": 1.071823279062907,
+                "max": 1.0914363861083984,
+                "min": 1.0574853420257568
+            },
+            "cputime": {
+                "avg": 0.9201531839999859,
+                "max": 0.9248702900000012,
+                "min": 0.9138502239999866
+            },
+            "memory": {
+                "avg": 1770.5546875,
+                "max": 1770.5546875,
+                "min": 1770.5546875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.025604755437611093,
+                "temp_outside": 0.02343919501022118
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Earth Mover's Distance",
+            "method_class": "<class 'd3bench.tools.frouros.EarthMoverDistance'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:20:25.636938",
+            "runtime": {
+                "avg": 1.2058197657267253,
+                "max": 1.2152471542358398,
+                "min": 1.1936554908752441
+            },
+            "cputime": {
+                "avg": 1.012882839333334,
+                "max": 1.0369751790000237,
+                "min": 0.9982005049999998
+            },
+            "memory": {
+                "avg": 1772.7734375,
+                "max": 1772.7734375,
+                "min": 1772.7734375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.0340599786839346,
+                "temp_outside": 1.514283412167351
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Energy Distance",
+            "method_class": "<class 'd3bench.tools.frouros.EnergyDistance'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:20:38.085853",
+            "runtime": {
+                "avg": 1.2219033241271973,
+                "max": 1.2429792881011963,
+                "min": 1.2062146663665771
+            },
+            "cputime": {
+                "avg": 1.0015211783333104,
+                "max": 1.0132777339999848,
+                "min": 0.9939615619999813
+            },
+            "memory": {
+                "avg": 1772.7708333333333,
+                "max": 1772.7734375,
+                "min": 1772.76953125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.0631784533753499,
+                "temp_outside": 0.4178400599500733
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Hellinger Distance",
+            "method_class": "<class 'd3bench.tools.frouros.HellingerDistance'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:20:49.635499",
+            "runtime": {
+                "avg": 1.1394658088684082,
+                "max": 1.1497085094451904,
+                "min": 1.1290898323059082
+            },
+            "cputime": {
+                "avg": 0.9753570296666491,
+                "max": 0.9893025449999868,
+                "min": 0.9650044009999874
+            },
+            "memory": {
+                "avg": 1772.7734375,
+                "max": 1772.7734375,
+                "min": 1772.7734375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.16001486005246876,
+                "temp_outside": 0.15309864470406404
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Histogram Intersection Normalized Complement",
+            "method_class": "<class 'd3bench.tools.frouros.HistogramIntersectionNormalizedComplement'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:21:00.885000",
+            "runtime": {
+                "avg": 1.1017108758290608,
+                "max": 1.1146678924560547,
+                "min": 1.0832102298736572
+            },
+            "cputime": {
+                "avg": 0.9596056383333197,
+                "max": 0.9633637139999678,
+                "min": 0.9551565599999776
+            },
+            "memory": {
+                "avg": 1772.7734375,
+                "max": 1772.7734375,
+                "min": 1772.7734375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.07626051596509287,
+                "temp_outside": 0.1149568108599881
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Jensen-Shannon Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.frouros.JensenShannonDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:21:12.799383",
+            "runtime": {
+                "avg": 1.162265459696452,
+                "max": 1.1830134391784668,
+                "min": 1.135770320892334
+            },
+            "cputime": {
+                "avg": 0.9819732569999928,
+                "max": 0.9882253829999854,
+                "min": 0.9783127989999798
+            },
+            "memory": {
+                "avg": 1772.8723958333333,
+                "max": 1772.87890625,
+                "min": 1772.8671875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.13884496323340492,
+                "temp_outside": 0.14022726859091766
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Kullback-Leibler Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.frouros.KullbackLeiblerDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:21:24.558876",
+            "runtime": {
+                "avg": 1.1599517663319905,
+                "max": 1.171339750289917,
+                "min": 1.1477210521697998
+            },
+            "cputime": {
+                "avg": 0.9847370229999797,
+                "max": 0.998451642999953,
+                "min": 0.976742306999995
+            },
+            "memory": {
+                "avg": 1772.87890625,
+                "max": 1772.87890625,
+                "min": 1772.87890625
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": Infinity,
+                "temp_outside": Infinity
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Batch Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.frouros.BatchMaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:21:36.041642",
+            "runtime": {
+                "avg": 1.129275639851888,
+                "max": 1.1344830989837646,
+                "min": 1.1258845329284668
+            },
+            "cputime": {
+                "avg": 0.6685658406666827,
+                "max": 0.6872099670000011,
+                "min": 0.656859255000029
+            },
+            "memory": {
+                "avg": 1772.93359375,
+                "max": 1772.93359375,
+                "min": 1772.93359375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.00122354337183328,
+                "temp_outside": 0.005072955357913023
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Population Stability Index",
+            "method_class": "<class 'd3bench.tools.frouros.PopulationStabilityIndex'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:21:47.953895",
+            "runtime": {
+                "avg": 1.1598624388376872,
+                "max": 1.175175666809082,
+                "min": 1.1444158554077148
+            },
+            "cputime": {
+                "avg": 1.0196018950000127,
+                "max": 1.0526612150000005,
+                "min": 0.992032977000008
+            },
+            "memory": {
+                "avg": 1772.93359375,
+                "max": 1772.93359375,
+                "min": 1772.93359375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 15.365846511088803,
+                "temp_outside": 5.8117461339567695
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Anderson-Darling Test",
+            "method_class": "<class 'd3bench.tools.frouros.AndersonDarlingTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:21:48.472646",
+            "runtime": {
+                "avg": 0.022401889165242512,
+                "max": 0.02839040756225586,
+                "min": 0.01938939094543457
+            },
+            "cputime": {
+                "avg": 0.019405881000011505,
+                "max": 0.01983581900003628,
+                "min": 0.019083584999975756
+            },
+            "memory": {
+                "avg": 1772.91796875,
+                "max": 1772.91796875,
+                "min": 1772.91796875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 566.6400478333059,
+                "temp_outside": 580.6060985369385
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Baumgartner Weiss Schindler Test",
+            "method_class": "<class 'd3bench.tools.frouros.BaumgartnerWeissSchindlerTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:23:32.272086",
+            "runtime": {
+                "avg": 10.536575476328531,
+                "max": 10.577552080154419,
+                "min": 10.4935462474823
+            },
+            "cputime": {
+                "avg": 10.368788040666667,
+                "max": 10.445904532999975,
+                "min": 10.221939848000034
+            },
+            "memory": {
+                "avg": 1922.6223958333333,
+                "max": 1924.35546875,
+                "min": 1919.15625
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 1304.5408644922418,
+                "temp_outside": 587.5361099322747
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.frouros.ChiSquareTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:23:32.840084",
+            "runtime": {
+                "avg": 0.012696345647176107,
+                "max": 0.013161420822143555,
+                "min": 0.012437105178833008
+            },
+            "cputime": {
+                "avg": 0.012439584333340767,
+                "max": 0.012482965999993212,
+                "min": 0.012415788000055272
+            },
+            "memory": {
+                "avg": 1803.46484375,
+                "max": 1803.46484375,
+                "min": 1803.46484375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 4037.8343057709762,
+                "temp_outside": 4043.809940108077
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.frouros.CramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:23:33.388362",
+            "runtime": {
+                "avg": 0.012883424758911133,
+                "max": 0.01392674446105957,
+                "min": 0.012341737747192383
+            },
+            "cputime": {
+                "avg": 0.012339945333318761,
+                "max": 0.012471602000005078,
+                "min": 0.012170053999966512
+            },
+            "memory": {
+                "avg": 1803.5703125,
+                "max": 1803.5703125,
+                "min": 1803.5703125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 64.52740300728874,
+                "temp_outside": 51.61094625519945
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.frouros.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:23:34.092053",
+            "runtime": {
+                "avg": 0.031973838806152344,
+                "max": 0.032668113708496094,
+                "min": 0.03159332275390625
+            },
+            "cputime": {
+                "avg": 0.032192268333346874,
+                "max": 0.032511281000040526,
+                "min": 0.03196847300000627
+            },
+            "memory": {
+                "avg": 1803.59765625,
+                "max": 1803.59765625,
+                "min": 1803.59765625
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.08279504191648757,
+                "temp_outside": 0.0935243346295107
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Kuiper's Test",
+            "method_class": "<class 'd3bench.tools.frouros.KuiperTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:23:34.826030",
+            "runtime": {
+                "avg": 0.034197330474853516,
+                "max": 0.03445696830749512,
+                "min": 0.03402304649353027
+            },
+            "cputime": {
+                "avg": 0.03419969466665407,
+                "max": 0.034309783999958654,
+                "min": 0.03411775099999659
+            },
+            "memory": {
+                "avg": 1803.59765625,
+                "max": 1803.59765625,
+                "min": 1803.59765625
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.08279504191648757,
+                "temp_outside": 0.0935243346295107
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Mann-Whitney U-Test",
+            "method_class": "<class 'd3bench.tools.frouros.MannWhitneyUTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:23:35.407774",
+            "runtime": {
+                "avg": 0.012084325154622396,
+                "max": 0.012436628341674805,
+                "min": 0.011807680130004883
+            },
+            "cputime": {
+                "avg": 0.01208485766665035,
+                "max": 0.012183425999978681,
+                "min": 0.011972615999980007
+            },
+            "memory": {
+                "avg": 1803.59765625,
+                "max": 1803.59765625,
+                "min": 1803.59765625
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 1152803973.0,
+                "temp_outside": 1280950547.0
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Welch's T-Test",
+            "method_class": "<class 'd3bench.tools.frouros.WelchTTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:23:35.872389",
+            "runtime": {
+                "avg": 0.003432591756184896,
+                "max": 0.0038416385650634766,
+                "min": 0.0031108856201171875
+            },
+            "cputime": {
+                "avg": 0.0032086889999807986,
+                "max": 0.0033119059999648925,
+                "min": 0.003018456999996033
+            },
+            "memory": {
+                "avg": 1803.72265625,
+                "max": 1803.72265625,
+                "min": 1803.72265625
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": -32.91646636644867,
+                "temp_outside": 17.061450355642634
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        }
+    ]
+]

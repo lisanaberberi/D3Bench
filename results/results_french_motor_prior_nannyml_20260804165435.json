@@ -1,0 +1,280 @@
+[
+    [
+        {
+            "method": "Jensen-Shannon Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.nannyml.JensenShannonDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T16:54:38.654348",
+            "runtime": {
+                "avg": 0.0491476853688558,
+                "max": 0.05010533332824707,
+                "min": 0.04859566688537598
+            },
+            "cputime": {
+                "avg": 0.045713508666667124,
+                "max": 0.0466938619999997,
+                "min": 0.044171176000000756
+            },
+            "memory": {
+                "avg": 1911.0494791666667,
+                "max": 1911.0625,
+                "min": 1911.03515625
+            },
+            "functional": {
+                "ClaimNb": true
+            },
+            "statistic": {
+                "ClaimNb": 0.9241858051490687
+            },
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Jensen-Shannon Divergence Drift Detection (Categorical)",
+            "method_class": "<class 'd3bench.tools.nannyml.JensenShannonDivergenceCategorical'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T16:54:41.306011",
+            "runtime": {
+                "avg": 0.048328797022501625,
+                "max": 0.05063366889953613,
+                "min": 0.047089576721191406
+            },
+            "cputime": {
+                "avg": 0.04735818233333333,
+                "max": 0.04800384900000054,
+                "min": 0.046212834000000313
+            },
+            "memory": {
+                "avg": 1911.0885416666667,
+                "max": 1911.09765625,
+                "min": 1911.08203125
+            },
+            "functional": {
+                "ClaimNb": true
+            },
+            "statistic": {
+                "ClaimNb": 0.9241858051490687
+            },
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Wasserstein Distance",
+            "method_class": "<class 'd3bench.tools.nannyml.WassersteinDistance'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T16:54:43.967292",
+            "runtime": {
+                "avg": 0.048632144927978516,
+                "max": 0.049442291259765625,
+                "min": 0.04761242866516113
+            },
+            "cputime": {
+                "avg": 0.04686941533333311,
+                "max": 0.05139737500000052,
+                "min": 0.043199290000000445
+            },
+            "memory": {
+                "avg": 1911.1328125,
+                "max": 1911.140625,
+                "min": 1911.125
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Hellinger Distance",
+            "method_class": "<class 'd3bench.tools.nannyml.HellingerDistance'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T16:54:46.647176",
+            "runtime": {
+                "avg": 0.047240495681762695,
+                "max": 0.04771780967712402,
+                "min": 0.04662346839904785
+            },
+            "cputime": {
+                "avg": 0.048112040666665,
+                "max": 0.04934228799999829,
+                "min": 0.04744277499999683
+            },
+            "memory": {
+                "avg": 1911.17578125,
+                "max": 1911.1796875,
+                "min": 1911.171875
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Hellinger Distance (Categorical)",
+            "method_class": "<class 'd3bench.tools.nannyml.HellingerDistanceCategorical'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T16:54:49.276880",
+            "runtime": {
+                "avg": 0.04530946413675944,
+                "max": 0.04551863670349121,
+                "min": 0.045130252838134766
+            },
+            "cputime": {
+                "avg": 0.04525354766666586,
+                "max": 0.04591256599999838,
+                "min": 0.04446483599999951
+            },
+            "memory": {
+                "avg": 1911.21875,
+                "max": 1911.23046875,
+                "min": 1911.20703125
+            },
+            "functional": {
+                "ClaimNb": true
+            },
+            "statistic": {
+                "ClaimNb": 0.8806247302847463
+            },
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.nannyml.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T16:54:51.942561",
+            "runtime": {
+                "avg": 0.04493403434753418,
+                "max": 0.04616355895996094,
+                "min": 0.04296684265136719
+            },
+            "cputime": {
+                "avg": 0.046338329333333185,
+                "max": 0.049657185000000936,
+                "min": 0.04429934099999855
+            },
+            "memory": {
+                "avg": 1911.26171875,
+                "max": 1911.265625,
+                "min": 1911.25390625
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.nannyml.ChiSquareTest'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T16:54:53.417347",
+            "runtime": {
+                "avg": 0.03290057182312012,
+                "max": 0.03614377975463867,
+                "min": 0.031070709228515625
+            },
+            "cputime": {
+                "avg": 0.030637956333335364,
+                "max": 0.03111755800000182,
+                "min": 0.029830959000001656
+            },
+            "memory": {
+                "avg": 1911.8059895833333,
+                "max": 1911.8125,
+                "min": 1911.80078125
+            },
+            "functional": {
+                "ClaimNb": true
+            },
+            "statistic": {
+                "ClaimNb": 132528.7908797797
+            },
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "L-Infinity Distance",
+            "method_class": "<class 'd3bench.tools.nannyml.LInfinityDistance'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T16:54:54.771289",
+            "runtime": {
+                "avg": 0.026079654693603516,
+                "max": 0.027493000030517578,
+                "min": 0.024584054946899414
+            },
+            "cputime": {
+                "avg": 0.025419478333333245,
+                "max": 0.02622615299999964,
+                "min": 0.024144325999998273
+            },
+            "memory": {
+                "avg": 1911.91796875,
+                "max": 1911.91796875,
+                "min": 1911.91796875
+            },
+            "functional": {
+                "ClaimNb": true
+            },
+            "statistic": {
+                "ClaimNb": 0.9495997120994909
+            },
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        }
+    ]
+]

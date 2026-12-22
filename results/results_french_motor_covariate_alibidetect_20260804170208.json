@@ -1,0 +1,412 @@
+[
+    [
+        {
+            "method": "Online Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineMaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:03:06.363679",
+            "runtime": {
+                "avg": 2.5485316117604575,
+                "max": 2.604543447494507,
+                "min": 2.5197107791900635
+            },
+            "cputime": {
+                "avg": 2.5695783306666655,
+                "max": 2.578896324999995,
+                "min": 2.5607817940000004
+            },
+            "memory": {
+                "avg": 1855.6380208333333,
+                "max": 1855.7265625,
+                "min": 1855.59375
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.047103941440582275,
+                "VehAge": 0.047103941440582275,
+                "DrivAge": 0.047103941440582275,
+                "BonusMalus": 0.047103941440582275,
+                "Density": 0.047103941440582275
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Online Least-Squares Density Difference",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineLeastSquaresDensityDifference'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:03:36.715552",
+            "runtime": {
+                "avg": 1.7005148728688557,
+                "max": 1.7515337467193604,
+                "min": 1.6085424423217773
+            },
+            "cputime": {
+                "avg": 1.7535337386666658,
+                "max": 1.7817308799999978,
+                "min": 1.7387197449999974
+            },
+            "memory": {
+                "avg": 1978.29296875,
+                "max": 1978.29296875,
+                "min": 1978.29296875
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.22479026019573212,
+                "VehAge": 0.22479026019573212,
+                "DrivAge": 0.22479026019573212,
+                "BonusMalus": 0.22479026019573212,
+                "Density": 0.22479026019573212
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Online Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineCramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:04:31.519539",
+            "runtime": {
+                "avg": 0.1859445571899414,
+                "max": 0.1881122589111328,
+                "min": 0.1840226650238037
+            },
+            "cputime": {
+                "avg": 0.16544726500000215,
+                "max": 0.17104560399999968,
+                "min": 0.16259027199998854
+            },
+            "memory": {
+                "avg": 2004.6328125,
+                "max": 2004.6328125,
+                "min": 2004.6328125
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 2.4995384216308594,
+                "VehAge": 13.779468536376953,
+                "DrivAge": 0.9993043541908264,
+                "BonusMalus": 0.8687992095947266,
+                "Density": -0.07622236013412476
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.alibi.ChiSquareTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:04:39.229127",
+            "runtime": {
+                "avg": 0.6478451093037924,
+                "max": 0.7554125785827637,
+                "min": 0.5918476581573486
+            },
+            "cputime": {
+                "avg": 0.5914395763333005,
+                "max": 0.5945840549999843,
+                "min": 0.5875778159999641
+            },
+            "memory": {
+                "avg": 2034.5963541666667,
+                "max": 2034.59765625,
+                "min": 2034.59375
+            },
+            "functional": {
+                "Area": true,
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "VehBrand": true,
+                "VehGas": true,
+                "Density": true
+            },
+            "statistic": {
+                "Area": 42015.0703125,
+                "VehPower": 1483.6658935546875,
+                "VehAge": 1531.760498046875,
+                "DrivAge": 1454.841552734375,
+                "BonusMalus": 1152.0042724609375,
+                "VehBrand": 3193.0234375,
+                "VehGas": 736.2449951171875,
+                "Density": 434987.0625
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.alibi.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:04:44.768535",
+            "runtime": {
+                "avg": 0.4884325663248698,
+                "max": 0.49045801162719727,
+                "min": 0.4872615337371826
+            },
+            "cputime": {
+                "avg": 0.48706174599999486,
+                "max": 0.48800745500000176,
+                "min": 0.4865518909999764
+            },
+            "memory": {
+                "avg": 2034.6236979166667,
+                "max": 2034.625,
+                "min": 2034.62109375
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.03971188887953758,
+                "VehAge": 0.044507842510938644,
+                "DrivAge": 0.02877844125032425,
+                "BonusMalus": 0.022472994402050972,
+                "Density": 0.21377375721931458
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.alibi.CramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:04:47.456724",
+            "runtime": {
+                "avg": 0.2030789057413737,
+                "max": 0.20438814163208008,
+                "min": 0.20235466957092285
+            },
+            "cputime": {
+                "avg": 0.2029768696666565,
+                "max": 0.20369668099999672,
+                "min": 0.20258474600001364
+            },
+            "memory": {
+                "avg": 2034.68359375,
+                "max": 2034.68359375,
+                "min": 2034.68359375
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 2853.925048828125,
+                "VehAge": 452.42669677734375,
+                "DrivAge": 68.83379364013672,
+                "BonusMalus": 15592.470703125,
+                "Density": 2722.31201171875
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Batch Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.alibi.MaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:04:57.065985",
+            "runtime": {
+                "avg": 0.8574020067850748,
+                "max": 0.8642354011535645,
+                "min": 0.8440072536468506
+            },
+            "cputime": {
+                "avg": 4.381047828999992,
+                "max": 4.418422155999963,
+                "min": 4.3305583040000215
+            },
+            "memory": {
+                "avg": 2034.7890625,
+                "max": 2034.7890625,
+                "min": 2034.7890625
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.03715640306472778,
+                "VehAge": 0.03715640306472778,
+                "DrivAge": 0.03715640306472778,
+                "BonusMalus": 0.03715640306472778,
+                "Density": 0.03715640306472778
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Least-Squares Density Difference",
+            "method_class": "<class 'd3bench.tools.alibi.LeastSquaresDensityDifference'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:04:59.510228",
+            "runtime": {
+                "avg": 0.07050069173177083,
+                "max": 0.07623100280761719,
+                "min": 0.06703948974609375
+            },
+            "cputime": {
+                "avg": 0.09348411900000049,
+                "max": 0.09469281200000523,
+                "min": 0.09225366300000815
+            },
+            "memory": {
+                "avg": 2035.4674479166667,
+                "max": 2035.46875,
+                "min": 2035.46484375
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.006705613806843758,
+                "VehAge": 0.006705613806843758,
+                "DrivAge": 0.006705613806843758,
+                "BonusMalus": 0.006705613806843758,
+                "Density": 0.006705613806843758
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Mixed-Type Tabular Data",
+            "method_class": "<class 'd3bench.tools.alibi.MixedTypeTabularData'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:05:06.496085",
+            "runtime": {
+                "avg": 0.5705522696177164,
+                "max": 0.5803561210632324,
+                "min": 0.5629992485046387
+            },
+            "cputime": {
+                "avg": 0.5630855413333317,
+                "max": 0.565651183,
+                "min": 0.5613360290000173
+            },
+            "memory": {
+                "avg": 2035.48828125,
+                "max": 2035.48828125,
+                "min": 2035.48828125
+            },
+            "functional": {
+                "Area": true,
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "VehBrand": true,
+                "VehGas": true,
+                "Density": true
+            },
+            "statistic": {
+                "Area": 42015.0703125,
+                "VehPower": 0.03971188887953758,
+                "VehAge": 0.044507842510938644,
+                "DrivAge": 0.02877844125032425,
+                "BonusMalus": 0.022472994402050972,
+                "VehBrand": 3193.0234375,
+                "VehGas": 736.2449951171875,
+                "Density": 0.21377375721931458
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        }
+    ]
+]

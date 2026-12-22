@@ -1,0 +1,584 @@
+[
+    [
+        {
+            "method": "Incremental Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.frouros.IncrementalKolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:39.100798",
+            "runtime": {
+                "avg": 0.0016069412231445312,
+                "max": 0.004817962646484375,
+                "min": 2.384185791015625e-07
+            },
+            "cputime": {
+                "avg": 2.78566666681949e-06,
+                "max": 7.211999999867658e-06,
+                "min": 5.139999998959865e-07
+            },
+            "memory": {
+                "avg": 1911.14453125,
+                "max": 1911.14453125,
+                "min": 1911.14453125
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Bhattacharyya Distance",
+            "method_class": "<class 'd3bench.tools.frouros.BhattacharyyaDistance'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:39.755045",
+            "runtime": {
+                "avg": 0.0037268797556559243,
+                "max": 0.005007266998291016,
+                "min": 0.002641439437866211
+            },
+            "cputime": {
+                "avg": 0.0035393560000004007,
+                "max": 0.004627111000001349,
+                "min": 0.00243345699999864
+            },
+            "memory": {
+                "avg": 1911.1484375,
+                "max": 1911.1484375,
+                "min": 1911.1484375
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Earth Mover's Distance",
+            "method_class": "<class 'd3bench.tools.frouros.EarthMoverDistance'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:40.326338",
+            "runtime": {
+                "avg": 0.0029747486114501953,
+                "max": 0.0036058425903320312,
+                "min": 0.002466440200805664
+            },
+            "cputime": {
+                "avg": 0.002637760333332887,
+                "max": 0.003343203000000017,
+                "min": 0.0021235799999992366
+            },
+            "memory": {
+                "avg": 1911.1484375,
+                "max": 1911.1484375,
+                "min": 1911.1484375
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Energy Distance",
+            "method_class": "<class 'd3bench.tools.frouros.EnergyDistance'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:40.909731",
+            "runtime": {
+                "avg": 0.0029523372650146484,
+                "max": 0.003971576690673828,
+                "min": 0.002405881881713867
+            },
+            "cputime": {
+                "avg": 0.002763094000000521,
+                "max": 0.0036526710000011064,
+                "min": 0.0021175250000009527
+            },
+            "memory": {
+                "avg": 1911.15234375,
+                "max": 1911.15234375,
+                "min": 1911.15234375
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Hellinger Distance",
+            "method_class": "<class 'd3bench.tools.frouros.HellingerDistance'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:41.501590",
+            "runtime": {
+                "avg": 0.0033315022786458335,
+                "max": 0.005126237869262695,
+                "min": 0.0022559165954589844
+            },
+            "cputime": {
+                "avg": 0.003970478333333342,
+                "max": 0.006158178999999819,
+                "min": 0.00217938800000006
+            },
+            "memory": {
+                "avg": 1911.15625,
+                "max": 1911.15625,
+                "min": 1911.15625
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Histogram Intersection Normalized Complement",
+            "method_class": "<class 'd3bench.tools.frouros.HistogramIntersectionNormalizedComplement'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:42.078888",
+            "runtime": {
+                "avg": 0.0028906663258870444,
+                "max": 0.0037174224853515625,
+                "min": 0.0024085044860839844
+            },
+            "cputime": {
+                "avg": 0.0026605893333335,
+                "max": 0.003519802999999655,
+                "min": 0.002165950000000194
+            },
+            "memory": {
+                "avg": 1911.1640625,
+                "max": 1911.1640625,
+                "min": 1911.1640625
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Jensen-Shannon Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.frouros.JensenShannonDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:42.670238",
+            "runtime": {
+                "avg": 0.0025092760721842446,
+                "max": 0.003510713577270508,
+                "min": 0.0019919872283935547
+            },
+            "cputime": {
+                "avg": 0.00293617633333317,
+                "max": 0.003961625000000524,
+                "min": 0.0021825209999999373
+            },
+            "memory": {
+                "avg": 1911.1640625,
+                "max": 1911.1640625,
+                "min": 1911.1640625
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Kullback-Leibler Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.frouros.KullbackLeiblerDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:43.245340",
+            "runtime": {
+                "avg": 0.002926349639892578,
+                "max": 0.00360107421875,
+                "min": 0.0024094581604003906
+            },
+            "cputime": {
+                "avg": 0.0024915053333340134,
+                "max": 0.003397501000000247,
+                "min": 0.001968880000001505
+            },
+            "memory": {
+                "avg": 1911.171875,
+                "max": 1911.171875,
+                "min": 1911.171875
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Batch Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.frouros.BatchMaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:44.038643",
+            "runtime": {
+                "avg": 5.642573038736979e-05,
+                "max": 9.655952453613281e-05,
+                "min": 3.361701965332031e-05
+            },
+            "cputime": {
+                "avg": 5.4297666666869304e-05,
+                "max": 7.351400000032982e-05,
+                "min": 4.156399999999394e-05
+            },
+            "memory": {
+                "avg": 1911.1796875,
+                "max": 1911.1796875,
+                "min": 1911.1796875
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Population Stability Index",
+            "method_class": "<class 'd3bench.tools.frouros.PopulationStabilityIndex'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:44.640274",
+            "runtime": {
+                "avg": 0.003957668940226237,
+                "max": 0.005214214324951172,
+                "min": 0.0033032894134521484
+            },
+            "cputime": {
+                "avg": 0.0024318193333332516,
+                "max": 0.0034607280000003016,
+                "min": 0.0018383029999995415
+            },
+            "memory": {
+                "avg": 1911.1940104166667,
+                "max": 1911.1953125,
+                "min": 1911.19140625
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Anderson-Darling Test",
+            "method_class": "<class 'd3bench.tools.frouros.AndersonDarlingTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:45.467323",
+            "runtime": {
+                "avg": 1.1920928955078125e-06,
+                "max": 2.6226043701171875e-06,
+                "min": 4.76837158203125e-07
+            },
+            "cputime": {
+                "avg": 1.4136666663944197e-06,
+                "max": 2.24100000068006e-06,
+                "min": 8.92999999280164e-07
+            },
+            "memory": {
+                "avg": 1911.1953125,
+                "max": 1911.1953125,
+                "min": 1911.1953125
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Baumgartner Weiss Schindler Test",
+            "method_class": "<class 'd3bench.tools.frouros.BaumgartnerWeissSchindlerTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:46.115142",
+            "runtime": {
+                "avg": 0.003849585851033529,
+                "max": 0.005042314529418945,
+                "min": 0.003052949905395508
+            },
+            "cputime": {
+                "avg": 0.002806721333333447,
+                "max": 0.003174726000001016,
+                "min": 0.002511824999999135
+            },
+            "memory": {
+                "avg": 1911.19921875,
+                "max": 1911.19921875,
+                "min": 1911.19921875
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 80000,
+            "n_testing_used": 80000,
+            "drift_index": null
+        },
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.frouros.ChiSquareTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:46.754627",
+            "runtime": {
+                "avg": 0.016101519266764324,
+                "max": 0.018628835678100586,
+                "min": 0.014684200286865234
+            },
+            "cputime": {
+                "avg": 0.01564680200000031,
+                "max": 0.017892025999998395,
+                "min": 0.014467179000000385
+            },
+            "memory": {
+                "avg": 1911.2734375,
+                "max": 1911.2734375,
+                "min": 1911.2734375
+            },
+            "functional": {
+                "ClaimNb": true
+            },
+            "statistic": {
+                "ClaimNb": 12081.808627300485
+            },
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.frouros.CramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:47.742712",
+            "runtime": {
+                "avg": 1.3510386149088542e-06,
+                "max": 3.337860107421875e-06,
+                "min": 2.384185791015625e-07
+            },
+            "cputime": {
+                "avg": 9.773333348543172e-07,
+                "max": 1.6620000025113768e-06,
+                "min": 6.040000002371926e-07
+            },
+            "memory": {
+                "avg": 1911.27734375,
+                "max": 1911.27734375,
+                "min": 1911.27734375
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.frouros.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:48.618982",
+            "runtime": {
+                "avg": 1.9073486328125e-06,
+                "max": 3.814697265625e-06,
+                "min": 4.76837158203125e-07
+            },
+            "cputime": {
+                "avg": 1.522000000401628e-06,
+                "max": 2.634000001222603e-06,
+                "min": 8.569999998542244e-07
+            },
+            "memory": {
+                "avg": 1911.27734375,
+                "max": 1911.27734375,
+                "min": 1911.27734375
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Kuiper's Test",
+            "method_class": "<class 'd3bench.tools.frouros.KuiperTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:49.463386",
+            "runtime": {
+                "avg": 1.1126200358072917e-06,
+                "max": 2.6226043701171875e-06,
+                "min": 2.384185791015625e-07
+            },
+            "cputime": {
+                "avg": 9.69999999729983e-07,
+                "max": 1.5900000001067838e-06,
+                "min": 6.030000001544522e-07
+            },
+            "memory": {
+                "avg": 1911.28125,
+                "max": 1911.28125,
+                "min": 1911.28125
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Mann-Whitney U-Test",
+            "method_class": "<class 'd3bench.tools.frouros.MannWhitneyUTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:50.340627",
+            "runtime": {
+                "avg": 2.5431315104166665e-06,
+                "max": 5.9604644775390625e-06,
+                "min": 7.152557373046875e-07
+            },
+            "cputime": {
+                "avg": 1.6030000011824086e-06,
+                "max": 2.9110000028254035e-06,
+                "min": 9.190000014314137e-07
+            },
+            "memory": {
+                "avg": 1911.28125,
+                "max": 1911.28125,
+                "min": 1911.28125
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Welch's T-Test",
+            "method_class": "<class 'd3bench.tools.frouros.WelchTTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:11:51.236720",
+            "runtime": {
+                "avg": 1.1920928955078125e-06,
+                "max": 2.86102294921875e-06,
+                "min": 2.384185791015625e-07
+            },
+            "cputime": {
+                "avg": 9.050000002730485e-07,
+                "max": 1.5249999982813733e-06,
+                "min": 5.800000018041374e-07
+            },
+            "memory": {
+                "avg": 1911.28515625,
+                "max": 1911.28515625,
+                "min": 1911.28515625
+            },
+            "functional": {},
+            "statistic": {},
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        }
+    ]
+]

@@ -1,0 +1,76 @@
+[
+    [
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.alibi.ChiSquareTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:05:20.615274",
+            "runtime": {
+                "avg": 0.013155857721964518,
+                "max": 0.01676154136657715,
+                "min": 0.011186599731445312
+            },
+            "cputime": {
+                "avg": 0.011421809000000374,
+                "max": 0.01161075300000114,
+                "min": 0.01130846999999946
+            },
+            "memory": {
+                "avg": 1910.9609375,
+                "max": 1910.9609375,
+                "min": 1910.9609375
+            },
+            "functional": {
+                "ClaimNb": true
+            },
+            "statistic": {
+                "ClaimNb": 12081.80859375
+            },
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        },
+        {
+            "method": "Mixed-Type Tabular Data",
+            "method_class": "<class 'd3bench.tools.alibi.MixedTypeTabularData'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 339006,
+                "len_testing": 113160
+            },
+            "time": "2026-08-04T17:05:21.399421",
+            "runtime": {
+                "avg": 0.011160691579182943,
+                "max": 0.011285066604614258,
+                "min": 0.011077404022216797
+            },
+            "cputime": {
+                "avg": 0.011390524333333355,
+                "max": 0.011516344999998651,
+                "min": 0.011158919000001433
+            },
+            "memory": {
+                "avg": 1910.96875,
+                "max": 1910.96875,
+                "min": 1910.96875
+            },
+            "functional": {
+                "ClaimNb": true
+            },
+            "statistic": {
+                "ClaimNb": 12081.80859375
+            },
+            "n_reference_used": 339006,
+            "n_testing_used": 113160,
+            "drift_index": null
+        }
+    ]
+]

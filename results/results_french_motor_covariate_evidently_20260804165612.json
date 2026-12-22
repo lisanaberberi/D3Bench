@@ -1,0 +1,696 @@
+[
+    [
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.evidently.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:56:21.868948",
+            "runtime": {
+                "avg": 0.9220256010691324,
+                "max": 1.0057876110076904,
+                "min": 0.878253698348999
+            },
+            "cputime": {
+                "avg": 0.8927390596666663,
+                "max": 0.9234620410000005,
+                "min": 0.8720597889999979
+            },
+            "memory": {
+                "avg": 1843.03125,
+                "max": 1843.03125,
+                "min": 1843.03125
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 7.485323723306863e-171,
+                "VehAge": 1.608444362511464e-214,
+                "DrivAge": 6.48532668004635e-90,
+                "BonusMalus": 5.408578025000406e-55,
+                "Density": 0.0
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.evidently.ChiSquareTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:56:25.452015",
+            "runtime": {
+                "avg": 0.33397936820983887,
+                "max": 0.3351404666900635,
+                "min": 0.3323245048522949
+            },
+            "cputime": {
+                "avg": 0.336124868,
+                "max": 0.33694540800000183,
+                "min": 0.3350140940000017
+            },
+            "memory": {
+                "avg": 1843.03125,
+                "max": 1843.03125,
+                "min": 1843.03125
+            },
+            "functional": {
+                "Area": true,
+                "VehBrand": true,
+                "VehGas": true
+            },
+            "statistic": {
+                "Area": 0.0,
+                "VehBrand": 0.0,
+                "VehGas": 0.0
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Z-Test",
+            "method_class": "<class 'd3bench.tools.evidently.ZTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:56:32.277442",
+            "runtime": {
+                "avg": 0.6463199456532797,
+                "max": 0.6489675045013428,
+                "min": 0.6441178321838379
+            },
+            "cputime": {
+                "avg": 0.6671067606666661,
+                "max": 0.6879906620000007,
+                "min": 0.6426444939999989
+            },
+            "memory": {
+                "avg": 1843.03125,
+                "max": 1843.03125,
+                "min": 1843.03125
+            },
+            "functional": {
+                "Area": true,
+                "VehBrand": true,
+                "VehGas": true
+            },
+            "statistic": {
+                "Area": 0.0,
+                "VehBrand": 0.0,
+                "VehGas": 0.0
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Wasserstein Distance",
+            "method_class": "<class 'd3bench.tools.evidently.WassersteinDistance'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:56:41.142739",
+            "runtime": {
+                "avg": 0.9193975130716959,
+                "max": 0.9480855464935303,
+                "min": 0.8930671215057373
+            },
+            "cputime": {
+                "avg": 0.8431326043333319,
+                "max": 0.8622066929999974,
+                "min": 0.8188372099999981
+            },
+            "memory": {
+                "avg": 1843.09375,
+                "max": 1843.09375,
+                "min": 1843.09375
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": true,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.06863271717194785,
+                "VehAge": 0.10337848500556712,
+                "DrivAge": 0.05110562141515932,
+                "BonusMalus": 0.025522404723525197,
+                "Density": 0.4388636581336352
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Kullback-Leibler Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.evidently.KullbackLeiblerDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:56:47.237402",
+            "runtime": {
+                "avg": 0.5555729071299235,
+                "max": 0.5599005222320557,
+                "min": 0.5526778697967529
+            },
+            "cputime": {
+                "avg": 0.5909277013333328,
+                "max": 0.606768437999996,
+                "min": 0.560459360000003
+            },
+            "memory": {
+                "avg": 1843.1171875,
+                "max": 1843.1171875,
+                "min": 1843.1171875
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.005914962507180408,
+                "VehAge": 0.005218889259163583,
+                "DrivAge": 0.0051754776770377275,
+                "BonusMalus": 0.001542271281339237,
+                "Density": 0.22350440653701084
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Population Stability Index",
+            "method_class": "<class 'd3bench.tools.evidently.PopulationStabilityIndex'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:56:53.221418",
+            "runtime": {
+                "avg": 0.5653023719787598,
+                "max": 0.5741391181945801,
+                "min": 0.5604033470153809
+            },
+            "cputime": {
+                "avg": 0.5761981580000016,
+                "max": 0.5970710730000022,
+                "min": 0.5650818330000007
+            },
+            "memory": {
+                "avg": 1843.1171875,
+                "max": 1843.1171875,
+                "min": 1843.1171875
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.011630661116631316,
+                "VehAge": 0.010862008509390593,
+                "DrivAge": 0.01056051367194428,
+                "BonusMalus": 0.0030962421151743253,
+                "Density": 0.5105736878240705
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Jensen-Shannon Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.evidently.JensenShannonDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:56:59.631495",
+            "runtime": {
+                "avg": 0.5587751865386963,
+                "max": 0.5617039203643799,
+                "min": 0.5539247989654541
+            },
+            "cputime": {
+                "avg": 0.5869293433333335,
+                "max": 0.6013271570000001,
+                "min": 0.5659678049999997
+            },
+            "memory": {
+                "avg": 1843.1484375,
+                "max": 1843.1484375,
+                "min": 1843.1484375
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.038099659819652056,
+                "VehAge": 0.03610676411762794,
+                "DrivAge": 0.03629699942613326,
+                "BonusMalus": 0.01951830300362689,
+                "Density": 0.2243931127787691
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Anderson-Darling Test",
+            "method_class": "<class 'd3bench.tools.evidently.AndersonDarlingTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:57:06.746275",
+            "runtime": {
+                "avg": 0.6817564964294434,
+                "max": 0.6860649585723877,
+                "min": 0.6739339828491211
+            },
+            "cputime": {
+                "avg": 0.6793461649999983,
+                "max": 0.6866751399999984,
+                "min": 0.6656112169999986
+            },
+            "memory": {
+                "avg": 1843.1484375,
+                "max": 1843.1484375,
+                "min": 1843.1484375
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.001,
+                "VehAge": 0.001,
+                "DrivAge": 0.001,
+                "BonusMalus": 0.001,
+                "Density": 0.001
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.evidently.CramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:57:13.317693",
+            "runtime": {
+                "avg": 0.6424190203348795,
+                "max": 0.6681840419769287,
+                "min": 0.6271030902862549
+            },
+            "cputime": {
+                "avg": 0.6226022803333345,
+                "max": 0.6287614140000102,
+                "min": 0.617561988999995
+            },
+            "memory": {
+                "avg": 1843.25390625,
+                "max": 1843.25390625,
+                "min": 1843.25390625
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 4.147558468892143e-07,
+                "VehAge": 1.2429916507183947e-07,
+                "DrivAge": 1.5105729889164365e-08,
+                "BonusMalus": 1.205419172922717e-06,
+                "Density": 4.2384281240259725e-07
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Hellinger Distance",
+            "method_class": "<class 'd3bench.tools.evidently.HellingerDistance'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:57:19.600964",
+            "runtime": {
+                "avg": 0.5913382371266683,
+                "max": 0.5937323570251465,
+                "min": 0.5878446102142334
+            },
+            "cputime": {
+                "avg": 0.5888102646666672,
+                "max": 0.5895766720000069,
+                "min": 0.5877063650000025
+            },
+            "memory": {
+                "avg": 1843.2578125,
+                "max": 1843.2578125,
+                "min": 1843.2578125
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.031027687833122857,
+                "VehAge": 0.024212310518290484,
+                "DrivAge": 0.031391257339135864,
+                "BonusMalus": 0.008695690734271748,
+                "Density": 0.18632133951868485
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Mann-Whitney U-Test",
+            "method_class": "<class 'd3bench.tools.evidently.MannWhitneyUTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:57:26.550269",
+            "runtime": {
+                "avg": 0.6614216963450114,
+                "max": 0.6658849716186523,
+                "min": 0.6581311225891113
+            },
+            "cputime": {
+                "avg": 0.6709185060000019,
+                "max": 0.6840590129999953,
+                "min": 0.6540785110000087
+            },
+            "memory": {
+                "avg": 1843.2578125,
+                "max": 1843.2578125,
+                "min": 1843.2578125
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": true,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": false
+            },
+            "statistic": {
+                "VehPower": 1.0,
+                "VehAge": 7.327343204203595e-286,
+                "DrivAge": 1.0,
+                "BonusMalus": 1.0,
+                "Density": 1.0
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Energy Distance",
+            "method_class": "<class 'd3bench.tools.evidently.EnergyDistance'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:57:35.379665",
+            "runtime": {
+                "avg": 0.8429292837778727,
+                "max": 0.8523528575897217,
+                "min": 0.8350660800933838
+            },
+            "cputime": {
+                "avg": 0.8488999336666628,
+                "max": 0.8523838889999951,
+                "min": 0.8453847809999928
+            },
+            "memory": {
+                "avg": 1843.2578125,
+                "max": 1843.2578125,
+                "min": 1843.2578125
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": false,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.08893661732363078,
+                "VehAge": 0.18936034363727267,
+                "DrivAge": 0.1533116482385988,
+                "BonusMalus": 0.08973884580826269,
+                "Density": 13.237203137552696
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "EPPS-Singleton Test",
+            "method_class": "<class 'd3bench.tools.evidently.EppsSingletonTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:57:43.367941",
+            "runtime": {
+                "avg": 0.7528732617696127,
+                "max": 0.7618598937988281,
+                "min": 0.747807502746582
+            },
+            "cputime": {
+                "avg": 0.7837611776666714,
+                "max": 0.8280950420000011,
+                "min": 0.7576028140000091
+            },
+            "memory": {
+                "avg": 1844.2578125,
+                "max": 1844.2578125,
+                "min": 1844.2578125
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 1.3311252094837367e-256,
+                "VehAge": 8.676085547824435e-299,
+                "DrivAge": 7.829542167768624e-209,
+                "BonusMalus": 6.193427466958527e-109,
+                "Density": 0.0
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "T-Test",
+            "method_class": "<class 'd3bench.tools.evidently.TTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:57:49.210110",
+            "runtime": {
+                "avg": 0.52703324953715,
+                "max": 0.5329594612121582,
+                "min": 0.5230801105499268
+            },
+            "cputime": {
+                "avg": 0.5405125560000007,
+                "max": 0.5592725390000055,
+                "min": 0.5293154900000019
+            },
+            "memory": {
+                "avg": 1844.3828125,
+                "max": 1844.3828125,
+                "min": 1844.3828125
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": false,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 7.756472491633037e-143,
+                "VehAge": 2.0482552635760043e-274,
+                "DrivAge": 1.0708648417903892e-34,
+                "BonusMalus": 0.1332033745809623,
+                "Density": 1.1930267814771134e-49
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Empirical Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.evidently.EmpiricalMaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:00:40.790195",
+            "runtime": {
+                "avg": 15.98989494641622,
+                "max": 16.065885543823242,
+                "min": 15.932185411453247
+            },
+            "cputime": {
+                "avg": 16.151033258666654,
+                "max": 16.20446580000001,
+                "min": 16.059030440999976
+            },
+            "memory": {
+                "avg": 1904.81640625,
+                "max": 1904.81640625,
+                "min": 1904.81640625
+            },
+            "functional": {
+                "VehPower": true,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": true
+            },
+            "statistic": {
+                "VehPower": 0.0,
+                "VehAge": 0.27,
+                "DrivAge": 0.1,
+                "BonusMalus": 0.54,
+                "Density": 0.0
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Total Variation Distance",
+            "method_class": "<class 'd3bench.tools.evidently.TotalVariationDistance'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:01:08.637508",
+            "runtime": {
+                "avg": 3.1051555474599204,
+                "max": 3.3004794120788574,
+                "min": 2.999105453491211
+            },
+            "cputime": {
+                "avg": 2.635035368666687,
+                "max": 2.936247750000007,
+                "min": 2.46966177500002
+            },
+            "memory": {
+                "avg": 1813.38671875,
+                "max": 1813.38671875,
+                "min": 1813.38671875
+            },
+            "functional": {
+                "Area": true,
+                "VehBrand": true,
+                "VehGas": false
+            },
+            "statistic": {
+                "Area": 0.0,
+                "VehBrand": 0.0,
+                "VehGas": 0.224
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        }
+    ]
+]

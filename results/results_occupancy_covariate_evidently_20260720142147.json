@@ -1,0 +1,483 @@
+[
+    [
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.evidently.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:21:49.281791",
+            "runtime": {
+                "avg": 0.0788877805074056,
+                "max": 0.09496831893920898,
+                "min": 0.07078218460083008
+            },
+            "cputime": {
+                "avg": 0.07093309999999953,
+                "max": 0.07114755199999934,
+                "min": 0.07073045899999997
+            },
+            "memory": {
+                "avg": 1547.4375,
+                "max": 1547.4921875,
+                "min": 1547.41015625
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.8637743095667989,
+                "co2": 0.0,
+                "temperature": 0.0
+            }
+        },
+        {
+            "method": "Wasserstein Distance",
+            "method_class": "<class 'd3bench.tools.evidently.WassersteinDistance'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:21:50.710125",
+            "runtime": {
+                "avg": 0.07786178588867188,
+                "max": 0.079437255859375,
+                "min": 0.07651710510253906
+            },
+            "cputime": {
+                "avg": 0.0773299000000005,
+                "max": 0.07798032600000049,
+                "min": 0.07694693900000082
+            },
+            "memory": {
+                "avg": 1549.73046875,
+                "max": 1549.73828125,
+                "min": 1549.71875
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.02318234183336821,
+                "co2": 0.23161530868332986,
+                "temperature": 1.1756851786015154
+            }
+        },
+        {
+            "method": "Kullback-Leibler Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.evidently.KullbackLeiblerDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:21:52.021832",
+            "runtime": {
+                "avg": 0.06958953539530437,
+                "max": 0.07021427154541016,
+                "min": 0.0684199333190918
+            },
+            "cputime": {
+                "avg": 0.0686075086666668,
+                "max": 0.06894205300000067,
+                "min": 0.06798259299999998
+            },
+            "memory": {
+                "avg": 1551.77734375,
+                "max": 1551.82421875,
+                "min": 1551.75390625
+            },
+            "functional": {
+                "measured": false,
+                "co2": false,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.0002839569329114973,
+                "co2": 0.09405421375104173,
+                "temperature": 0.7925075396596881
+            }
+        },
+        {
+            "method": "Population Stability Index",
+            "method_class": "<class 'd3bench.tools.evidently.PopulationStabilityIndex'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:21:53.323607",
+            "runtime": {
+                "avg": 0.06784812609354655,
+                "max": 0.06808710098266602,
+                "min": 0.06747031211853027
+            },
+            "cputime": {
+                "avg": 0.06893312699999991,
+                "max": 0.07100474699999992,
+                "min": 0.06719259700000002
+            },
+            "memory": {
+                "avg": 1553.9713541666667,
+                "max": 1553.97265625,
+                "min": 1553.96875
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.000560119493255211,
+                "co2": 0.1886693441167762,
+                "temperature": 1.905698511510941
+            }
+        },
+        {
+            "method": "Jensen-Shannon Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.evidently.JensenShannonDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:21:54.900653",
+            "runtime": {
+                "avg": 0.06925710042317708,
+                "max": 0.07005596160888672,
+                "min": 0.06831002235412598
+            },
+            "cputime": {
+                "avg": 0.06882461066666738,
+                "max": 0.06932750200000015,
+                "min": 0.06845889300000074
+            },
+            "memory": {
+                "avg": 1555.8515625,
+                "max": 1555.8515625,
+                "min": 1555.8515625
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.008366180077773807,
+                "co2": 0.1545125916765585,
+                "temperature": 0.43727276281444993
+            }
+        },
+        {
+            "method": "Anderson-Darling Test",
+            "method_class": "<class 'd3bench.tools.evidently.AndersonDarlingTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:21:56.433104",
+            "runtime": {
+                "avg": 0.08251126607259114,
+                "max": 0.08315420150756836,
+                "min": 0.0816187858581543
+            },
+            "cputime": {
+                "avg": 0.08376616299999995,
+                "max": 0.08555052899999893,
+                "min": 0.08261034099999875
+            },
+            "memory": {
+                "avg": 1556.51953125,
+                "max": 1556.51953125,
+                "min": 1556.51953125
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.0011943124817301288,
+                "co2": 0.001,
+                "temperature": 0.001
+            }
+        },
+        {
+            "method": "Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.evidently.CramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:21:57.826192",
+            "runtime": {
+                "avg": 0.07434312502543132,
+                "max": 0.07523989677429199,
+                "min": 0.07332253456115723
+            },
+            "cputime": {
+                "avg": 0.07351709699999986,
+                "max": 0.07413456800000162,
+                "min": 0.07309642999999966
+            },
+            "memory": {
+                "avg": 1556.59375,
+                "max": 1556.59375,
+                "min": 1556.59375
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 2.5329628305925667e-07,
+                "co2": 7.085890241231851e-08,
+                "temperature": 2.871710325091925e-07
+            }
+        },
+        {
+            "method": "Hellinger Distance",
+            "method_class": "<class 'd3bench.tools.evidently.HellingerDistance'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:21:59.390211",
+            "runtime": {
+                "avg": 0.08524481455485027,
+                "max": 0.08671188354492188,
+                "min": 0.08403205871582031
+            },
+            "cputime": {
+                "avg": 0.08532912933333255,
+                "max": 0.08623464300000094,
+                "min": 0.08467241999999686
+            },
+            "memory": {
+                "avg": 1556.59375,
+                "max": 1556.59375,
+                "min": 1556.59375
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.008366836359396593,
+                "co2": 0.1557296402173621,
+                "temperature": 0.45971906757790965
+            }
+        },
+        {
+            "method": "Mann-Whitney U-Test",
+            "method_class": "<class 'd3bench.tools.evidently.MannWhitneyUTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:22:00.782531",
+            "runtime": {
+                "avg": 0.07218082745869954,
+                "max": 0.0729525089263916,
+                "min": 0.07134008407592773
+            },
+            "cputime": {
+                "avg": 0.07575418266666507,
+                "max": 0.08176885399999989,
+                "min": 0.07254731699999795
+            },
+            "memory": {
+                "avg": 1556.61328125,
+                "max": 1556.61328125,
+                "min": 1556.61328125
+            },
+            "functional": {
+                "measured": false,
+                "co2": false,
+                "temperature": false
+            },
+            "statistic": {
+                "measured": 0.9920731273636686,
+                "co2": 1.0,
+                "temperature": 1.0
+            }
+        },
+        {
+            "method": "Energy Distance",
+            "method_class": "<class 'd3bench.tools.evidently.EnergyDistance'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:22:02.202056",
+            "runtime": {
+                "avg": 0.07657933235168457,
+                "max": 0.07857322692871094,
+                "min": 0.07525324821472168
+            },
+            "cputime": {
+                "avg": 0.07533017533333464,
+                "max": 0.07558752699999971,
+                "min": 0.07497066400000207
+            },
+            "memory": {
+                "avg": 1558.3723958333333,
+                "max": 1558.45703125,
+                "min": 1558.328125
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.008252415140674983,
+                "co2": 1.4547204227771549,
+                "temperature": 0.4167697914809585
+            }
+        },
+        {
+            "method": "EPPS-Singleton Test",
+            "method_class": "<class 'd3bench.tools.evidently.EppsSingletonTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:22:04.650495",
+            "runtime": {
+                "avg": 0.20762077967325845,
+                "max": 0.217728853225708,
+                "min": 0.20216584205627441
+            },
+            "cputime": {
+                "avg": 0.20266891799999934,
+                "max": 0.20415542499999972,
+                "min": 0.20169937600000054
+            },
+            "memory": {
+                "avg": 1560.8645833333333,
+                "max": 1560.8671875,
+                "min": 1560.859375
+            },
+            "functional": {
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "co2": 0.0,
+                "temperature": 0.0
+            }
+        },
+        {
+            "method": "T-Test",
+            "method_class": "<class 'd3bench.tools.evidently.TTest'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:22:05.940843",
+            "runtime": {
+                "avg": 0.06613723436991374,
+                "max": 0.06700491905212402,
+                "min": 0.06563282012939453
+            },
+            "cputime": {
+                "avg": 0.07014705033333257,
+                "max": 0.07844918900000053,
+                "min": 0.06583497899999813
+            },
+            "memory": {
+                "avg": 1562.1731770833333,
+                "max": 1562.1953125,
+                "min": 1562.16015625
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.015852193808866627,
+                "co2": 5.994806274809877e-129,
+                "temperature": 0.0
+            }
+        },
+        {
+            "method": "Empirical Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.evidently.EmpiricalMaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Evidently",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:23:50.929662",
+            "runtime": {
+                "avg": 9.770579735438028,
+                "max": 10.88012409210205,
+                "min": 9.081198930740356
+            },
+            "cputime": {
+                "avg": 13.008853241333332,
+                "max": 13.112173716000001,
+                "min": 12.923509776000003
+            },
+            "memory": {
+                "avg": 1665.83984375,
+                "max": 1665.83984375,
+                "min": 1665.83984375
+            },
+            "functional": {
+                "measured": false,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.64,
+                "co2": 0.0,
+                "temperature": 0.0
+            }
+        }
+    ]
+]

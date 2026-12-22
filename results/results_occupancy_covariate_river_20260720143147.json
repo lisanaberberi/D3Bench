@@ -1,0 +1,140 @@
+[
+    [
+        {
+            "method": "Adaptive Windowing",
+            "method_class": "<class 'd3bench.tools.river.AdaptiveWindowing'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:31:48.188442",
+            "runtime": {
+                "avg": 0.04724884033203125,
+                "max": 0.04815101623535156,
+                "min": 0.04669666290283203
+            },
+            "cputime": {
+                "avg": 0.046625230999999566,
+                "max": 0.04721150800000018,
+                "min": 0.04614210899999982
+            },
+            "memory": {
+                "avg": 1544.0638020833333,
+                "max": 1544.06640625,
+                "min": 1544.0625
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": null
+        },
+        {
+            "method": "Online Kolmogorov-Smirnov",
+            "method_class": "<class 'd3bench.tools.river.OnlineKolmogorovSmirnov'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:31:50.798960",
+            "runtime": {
+                "avg": 0.20877846082051596,
+                "max": 0.22371602058410645,
+                "min": 0.18459296226501465
+            },
+            "cputime": {
+                "avg": 0.18813576333333337,
+                "max": 0.20696282499999974,
+                "min": 0.17561941900000022
+            },
+            "memory": {
+                "avg": 1544.08984375,
+                "max": 1544.08984375,
+                "min": 1544.08984375
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": {
+                "measured": 0.0025300622362698397,
+                "co2": 0.0025300622362698397,
+                "temperature": 0.0025300622362698397
+            }
+        },
+        {
+            "method": "Page-Hinkley Test",
+            "method_class": "<class 'd3bench.tools.river.PageHinkleyTest'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:31:51.432005",
+            "runtime": {
+                "avg": 0.021087646484375,
+                "max": 0.021183013916015625,
+                "min": 0.020957469940185547
+            },
+            "cputime": {
+                "avg": 0.02054312266666673,
+                "max": 0.020675836000000558,
+                "min": 0.02040298700000065
+            },
+            "memory": {
+                "avg": 1544.08984375,
+                "max": 1544.08984375,
+                "min": 1544.08984375
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": null
+        },
+        {
+            "method": "Periodic Trigger",
+            "method_class": "<class 'd3bench.tools.river.PeriodicTrigger'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 16091,
+                "len_testing": 30464
+            },
+            "time": "2026-07-20T14:31:51.845330",
+            "runtime": {
+                "avg": 0.003958384195963542,
+                "max": 0.003963947296142578,
+                "min": 0.003949880599975586
+            },
+            "cputime": {
+                "avg": 0.003986691333333662,
+                "max": 0.00406560800000122,
+                "min": 0.003946595000000386
+            },
+            "memory": {
+                "avg": 1544.08984375,
+                "max": 1544.08984375,
+                "min": 1544.08984375
+            },
+            "functional": {
+                "measured": true,
+                "co2": true,
+                "temperature": true
+            },
+            "statistic": null
+        }
+    ]
+]
