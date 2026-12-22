@@ -1,0 +1,9 @@
+# Everything except this folder
+/*
+!.gitignore
+!results_alibidetect_*.json
+!results_evidently_*.json
+!results_frouros_*.json
+!results_nannyml_*.json
+!results_river_*.json
+!visualization_*.ipynb
