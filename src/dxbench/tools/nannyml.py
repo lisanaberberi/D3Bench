@@ -6,7 +6,7 @@ from typing import Any
 import nannyml as nml
 import pandas as pd
 
-from d3bench import utils
+from dxbench import utils
 
 
 def _alert_per_feature(results: Any, method: str, features: list[str]) -> dict[str, bool]:

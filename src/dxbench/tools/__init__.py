@@ -12,15 +12,15 @@ from evidently.future.datasets import Dataset as EDataset
 from pydantic import Field
 from pydantic_settings import BaseSettings
 
-import d3bench.tools.alibi as tools_alibi
-import d3bench.tools.evidently as tools_evidently
-import d3bench.tools.frouros as tools_frouros
-import d3bench.tools.menelaus as tools_menelaus
-import d3bench.tools.nannyml as tools_nannyml
-import d3bench.tools.river as tools_river
-from d3bench import methods
-from d3bench.config import Framework, MethodFamily
-from d3bench.utils import Data, MethodNotApplicable, numeric_column_indices
+import dxbench.tools.alibi as tools_alibi
+import dxbench.tools.evidently as tools_evidently
+import dxbench.tools.frouros as tools_frouros
+import dxbench.tools.menelaus as tools_menelaus
+import dxbench.tools.nannyml as tools_nannyml
+import dxbench.tools.river as tools_river
+from dxbench import methods
+from dxbench.config import Framework, MethodFamily
+from dxbench.utils import Data, MethodNotApplicable, numeric_column_indices
 
 # pylint: disable=too-few-public-methods
 # pylint: disable=line-too-long
@@ -368,7 +368,7 @@ class River(Tool):
         # raise "math domain error" / hang -- which is why they were disabled.
         # They now run only in a supervised concept-drift scenario, where the
         # shared classifier supplies exactly that 0/1 error stream (see
-        # d3bench.supervised); each is flagged error_stream_only (river.py), so
+        # dxbench.supervised); each is flagged error_stream_only (river.py), so
         # in an unsupervised covariate/prior run they're skipped
         # (MethodNotApplicable) rather than crashing.
         methods.OnlineCD.DRIFT_DETECTION_METHOD: tools_river.DriftDetectionMethod,
@@ -412,7 +412,7 @@ class River(Tool):
         # the detector input. Under a concept scenario the online-CD detectors
         # consume the shared classifier's 0/1 error stream instead and return
         # from test() before ever reading this numeric frame (see river.py and
-        # d3bench.supervised) -- so the log would advertise a feature vector no
+        # dxbench.supervised) -- so the log would advertise a feature vector no
         # detector uses. The error stream is attached (per detector, by
         # benchmarks.Job) exactly when drift_type == "concept", and preprocess
         # only sees self.data, so that is the reliable proxy here -- there is no

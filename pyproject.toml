@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 
 [project]
-name = "d3-benchmark"
+name = "dxbench"
 description = "Source code of the thesis work carried out at Software AG"
 authors = [{ name = "Rieke Mueller", email = "rieke_mueller@softwareag.com" }]
 license = { text = "Apache License 2.0" }

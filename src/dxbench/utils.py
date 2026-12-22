@@ -129,7 +129,7 @@ class BaseTestMethod(ABC):
 
     #: Set by Job (benchmarks.Job.__init__) only for a concept-drift scenario:
     #: the shared supervised classifier's 0/1 error stream (see
-    #: d3bench.supervised.ErrorStream). None for covariate/prior, which is the
+    #: dxbench.supervised.ErrorStream). None for covariate/prior, which is the
     #: signal every online-CD adapter uses to stay on its existing
     #: unsupervised feature-norm path rather than the supervised one.
     error_stream: Optional[Any] = None

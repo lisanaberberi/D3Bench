@@ -7,7 +7,7 @@ import pandas as pd
 import numpy as np
 from alibi_detect import cd
 
-from d3bench import utils
+from dxbench import utils
 
 
 def _statistic_value(data: dict[str, Any]) -> Optional[Any]:

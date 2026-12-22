@@ -9,7 +9,7 @@ framework's concept-drift detector (Frouros DDM/EDDM/HDDM/..., River
 ADWIN/Page-Hinkley/...) is compared on the *identical* error signal rather
 than each adapter reducing the features to its own covariate-style stream.
 This is the "genuine P(y|X)-style supervised monitoring" the DataElec2
-docstring flags as a follow-up (see d3bench.datasets).
+docstring flags as a follow-up (see dxbench.datasets).
 
 The classifier is deliberately fixed and simple -- a StandardScaler (numeric)
 + OneHotEncoder (categorical) + LogisticRegression pipeline, mirroring the
@@ -43,7 +43,7 @@ from sklearn.model_selection import cross_val_predict
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from d3bench.utils import Data
+from dxbench.utils import Data
 
 # Shared with the tool adapters' own RNGs so the whole run is reproducible.
 _SEED = 31

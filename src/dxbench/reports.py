@@ -9,8 +9,8 @@ from typing import Any, Dict, List, Optional, Union
 
 from pydantic import BaseModel, Field
 
-from d3bench import methods
-from d3bench.config import Framework
+from dxbench import methods
+from dxbench.config import Framework
 
 # pylint: disable=too-many-instance-attributes
 # pylint: disable=too-few-public-methods

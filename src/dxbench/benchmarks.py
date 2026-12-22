@@ -11,11 +11,11 @@ from memory_profiler import memory_usage
 from pydantic import Field
 from pydantic_settings import BaseSettings
 
-from d3bench import reports, supervised
-from d3bench.config import Criteria, Method, MethodFamily
-from d3bench.reports import Report, TestInformation
-from d3bench.tools import Tool
-from d3bench.utils import BaseTestMethod, Data, MethodNotApplicable
+from dxbench import reports, supervised
+from dxbench.config import Criteria, Method, MethodFamily
+from dxbench.reports import Report, TestInformation
+from dxbench.tools import Tool
+from dxbench.utils import BaseTestMethod, Data, MethodNotApplicable
 
 # pylint: disable=too-few-public-methods
 logger = logging.getLogger(__name__)
@@ -258,7 +258,7 @@ def get_reports(
 ) -> Generator[Report, None, None]:
     """Return the drift detection values for methods in the given families.
 
-    ``families`` is the scenario's resolved_families (see d3bench.scenario
+    ``families`` is the scenario's resolved_families (see dxbench.scenario
     and config.DEFAULT_FAMILIES) -- restricts which of tool's four method
     dicts get run, so e.g. a concept-drift scenario isn't answered by a
     tool's covariate-only (batch_dd) methods.
@@ -290,7 +290,7 @@ class Job:
         # dataset that declares none, so this is inert there.
         self.detector.categorical_columns = benchmark.tool.data.categorical_columns
         # For a concept-drift scenario, hand the detector the shared supervised
-        # classifier's 0/1 error stream (see d3bench.supervised). Its presence
+        # classifier's 0/1 error stream (see dxbench.supervised). Its presence
         # is what switches the online-CD adapters from their unsupervised
         # feature-norm path onto genuine P(y|X) error-stream monitoring; None
         # for covariate/prior leaves that path untouched. Only online_cd

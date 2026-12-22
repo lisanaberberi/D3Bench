@@ -6,16 +6,16 @@ benchmarking process.
 from pathlib import Path
 from typing import Type
 
-from d3bench import datasets, tools
-from d3bench.config import Criteria, Datafile, Framework, scenarios_path
-from d3bench.datasets import Dataset
-from d3bench.results import Results
-from d3bench.tools import Tool
+from dxbench import datasets, tools
+from dxbench.config import Criteria, Datafile, Framework, scenarios_path
+from dxbench.datasets import Dataset
+from dxbench.results import Results
+from dxbench.tools import Tool
 
 # pylint: disable=too-few-public-methods
 
 
-# Dataset classes keyed by datafile name. Scenarios (see d3bench.scenario)
+# Dataset classes keyed by datafile name. Scenarios (see dxbench.scenario)
 # instantiate these directly with per-scenario boundary/building_id/path;
 # DATASETS below covers the plain-CLI path with fixed defaults.
 DATASET_CLASSES: dict[Datafile, Type[Dataset]] = {
@@ -45,7 +45,7 @@ TOOLS: dict[Framework, Type[Tool]] = {
 # used to default to Options' boundary (2022-01-01) while
 # scenarios/energy_covariate.toml has always split on 2020-04-01).
 # Anchored to config.scenarios_path (project-root-relative, not cwd-relative)
-# so that importing d3bench works from any working directory.
+# so that importing dxbench works from any working directory.
 _CANONICAL_SCENARIOS: dict[Datafile, Path] = {
     "energy": scenarios_path / "energy_covariate.toml",
     "occupancy": scenarios_path / "occupancy_covariate.toml",
@@ -59,11 +59,11 @@ _CANONICAL_SCENARIOS: dict[Datafile, Path] = {
 def _load_datasets() -> dict[Datafile, Dataset]:
     """Instantiate DATASETS from each dataset's canonical scenario TOML.
 
-    Local import: d3bench.scenario itself does `from d3bench import
+    Local import: dxbench.scenario itself does `from dxbench import
     DATASET_CLASSES, TOOLS`, so importing it at module scope (before those
     two names exist) would deadlock this circular import.
     """
-    from d3bench.scenario import Scenario  # pylint: disable=import-outside-toplevel
+    from dxbench.scenario import Scenario  # pylint: disable=import-outside-toplevel
 
     return {name: Scenario.from_toml(path).load_dataset() for name, path in _CANONICAL_SCENARIOS.items()}
 

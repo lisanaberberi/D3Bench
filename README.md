@@ -31,7 +31,7 @@ python3 -m venv venv
 source venv/bin/activate
 pip3 install --upgrade pip setuptools
 
-# d3bench plus all five drift detection libraries
+# dxbench plus all five drift detection libraries
 pip3 install -e ".[full]"
 ```
 
@@ -62,7 +62,7 @@ eligible and which columns are monitored, so no per-tool configuration is involv
 
 A covariate scenario monitors the feature columns, a prior scenario narrows to the label
 alone, and a concept scenario trains one shared classifier on the reference split and
-streams its 0/1 misclassification sequence to every detector (`d3bench.supervised`), so
+streams its 0/1 misclassification sequence to every detector (`dxbench.supervised`), so
 concept-drift detectors are compared on an identical error signal.
 
 ## Usage
@@ -70,14 +70,14 @@ concept-drift detectors are compared on an identical error signal.
 Run a scenario exactly as configured in its TOML:
 
 ```shell
-python3 -m d3bench --scenario scenarios/french_motor_prior.toml
+python3 -m dxbench --scenario scenarios/french_motor_prior.toml
 ```
 
 Narrow a run — **set-valued flags take a comma-separated list** (not space-separated) and
 override the scenario's own `[run]` values:
 
 ```shell
-python3 -m d3bench --scenario scenarios/elec2_concept.toml \
+python3 -m dxbench --scenario scenarios/elec2_concept.toml \
     --tools Frouros,River --criteria functional,statistics
 ```
 
@@ -89,7 +89,7 @@ scenario; that path currently raises a `TypeError` and is not usable.)
 All options:
 
 ```shell
-python3 -m d3bench --help
+python3 -m dxbench --help
 ```
 
 Each run writes one JSON file per tool under `results/`, holding a per-method,
@@ -101,7 +101,7 @@ and the timing/memory statistics.
 
 ![](benchmark-highlevel.png)
 
-* **src/d3bench** — the installable package.
+* **src/dxbench** — the installable package.
   * **config.py** — available frameworks, datasets and criteria; which method families each drift type resolves to.
   * **scenario.py** — parses a scenario TOML and runs it end to end.
   * **datasets.py** — `Dataset` classes binding a datafile, its preprocessing and its reference/testing split.
@@ -120,7 +120,7 @@ and the timing/memory statistics.
 Run every scenario:
 
 ```shell
-for s in scenarios/*.toml; do python3 -m d3bench --scenario "$s"; done
+for s in scenarios/*.toml; do python3 -m dxbench --scenario "$s"; done
 ```
 
 Re-running is not required to rebuild the tables and figures — the generators under
@@ -133,7 +133,7 @@ counts and target columns come straight from the scenario definitions:
 ```shell
 python -c "
 import glob, pathlib
-from d3bench.scenario import Scenario
+from dxbench.scenario import Scenario
 for p in sorted(glob.glob('scenarios/*.toml')):
     d = Scenario.from_toml(p).load_dataset().split_data()
     print(f'{pathlib.Path(p).stem:24} ref={len(d.reference):>7,} test={len(d.testing):>7,}'
@@ -144,8 +144,8 @@ The Elec2 concept-drift finding:
 
 ```shell
 python -c "
-from d3bench.scenario import Scenario
-from d3bench.supervised import error_stream
+from dxbench.scenario import Scenario
+from dxbench.supervised import error_stream
 d = Scenario.from_toml('scenarios/elec2_concept.toml').load_dataset().split_data()
 es = error_stream(d); t = es.testing; h = len(t) // 2
 print(f'reference (out-of-fold) = {es.reference.mean():.3f}   testing stream = {t.mean():.3f}')

@@ -9,10 +9,10 @@ from typing import Generator
 
 from pydantic.json import pydantic_encoder
 
-from d3bench.benchmarks import get_reports
-from d3bench.config import Criteria, Framework, MethodFamily, results_path
-from d3bench.reports import Report
-from d3bench.tools import Tool
+from dxbench.benchmarks import get_reports
+from dxbench.config import Criteria, Framework, MethodFamily, results_path
+from dxbench.reports import Report
+from dxbench.tools import Tool
 
 
 class Results(Mapping):

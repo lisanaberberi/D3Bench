@@ -6,7 +6,7 @@ from typing import Any
 import pandas as pd
 from menelaus import change_detection, concept_drift, data_drift
 
-from d3bench import utils
+from dxbench import utils
 
 # Change detection and Concept drift
 
