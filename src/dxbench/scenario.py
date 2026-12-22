@@ -21,8 +21,8 @@ from typing import Optional, Union
 
 from pydantic import BaseModel, Field, field_validator, model_validator
 
-from d3bench import DATASET_CLASSES, TOOLS
-from d3bench.config import (
+from dxbench import DATASET_CLASSES, TOOLS
+from dxbench.config import (
     DEFAULT_FAMILIES,
     Criteria,
     Datafile,
@@ -30,12 +30,12 @@ from d3bench.config import (
     MethodFamily,
     resolve_project_path,
 )
-from d3bench.datasets import Dataset
-from d3bench.datasets import Options as DatasetOptions
-from d3bench.results import Results
-from d3bench.tools import Options as ToolOptions
-from d3bench.tools import Tool
-from d3bench.utils import Data, DriftType
+from dxbench.datasets import Dataset
+from dxbench.datasets import Options as DatasetOptions
+from dxbench.results import Results
+from dxbench.tools import Options as ToolOptions
+from dxbench.tools import Tool
+from dxbench.utils import Data, DriftType
 
 # Datasets that configure their own reference/testing split internally (via
 # Options defaults -- seed, target_claim_rate, ... -- or, for elec2, a fixed
@@ -65,7 +65,7 @@ class DataConfig(BaseModel):
     Cross-sectional datasets with no time axis (motor) split on
     ``current_regions`` instead -- exactly one of the two must be set,
     matching whichever ground-truth split the dataset's ``Dataset`` subclass
-    implements (see ``d3bench.datasets``). Self-configuring datasets (e.g.
+    implements (see ``dxbench.datasets``). Self-configuring datasets (e.g.
     motor_prior, see ``_SELF_CONFIGURING_DATASETS``) require neither -- they
     build their own split from ``Options`` defaults instead.
     """

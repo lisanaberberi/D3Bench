@@ -5,10 +5,10 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "python -m d3bench",
+            "name": "python -m dxbench",
             "type": "debugpy",
             "request": "launch",
-            "module": "d3bench"
+            "module": "dxbench"
         }
     ]
 }

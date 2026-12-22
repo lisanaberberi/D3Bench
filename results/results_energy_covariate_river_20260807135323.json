@@ -1,0 +1,147 @@
+[
+    [
+        {
+            "method": "Adaptive Windowing",
+            "method_class": "<class 'd3bench.tools.river.AdaptiveWindowing'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T13:53:25.654763",
+            "runtime": {
+                "avg": 0.12967069943745932,
+                "max": 0.13382577896118164,
+                "min": 0.1270456314086914
+            },
+            "cputime": {
+                "avg": 0.12961751033333435,
+                "max": 0.13085030500000094,
+                "min": 0.12846840000000093
+            },
+            "memory": {
+                "avg": 1766.01171875,
+                "max": 1766.01171875,
+                "min": 1766.01171875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 311
+        },
+        {
+            "method": "Online Kolmogorov-Smirnov",
+            "method_class": "<class 'd3bench.tools.river.OnlineKolmogorovSmirnov'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T13:55:16.759447",
+            "runtime": {
+                "avg": 10.940342982610067,
+                "max": 11.046417474746704,
+                "min": 10.789049863815308
+            },
+            "cputime": {
+                "avg": 11.219114351666668,
+                "max": 11.387971622999999,
+                "min": 11.105129889000004
+            },
+            "memory": {
+                "avg": 1766.08203125,
+                "max": 1766.08203125,
+                "min": 1766.08203125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.0025300622362698397,
+                "temp_outside": 0.0025300622362698397
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 305
+        },
+        {
+            "method": "Page-Hinkley Test",
+            "method_class": "<class 'd3bench.tools.river.PageHinkleyTest'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T13:55:17.523087",
+            "runtime": {
+                "avg": 0.04514463742574056,
+                "max": 0.04534745216369629,
+                "min": 0.04492354393005371
+            },
+            "cputime": {
+                "avg": 0.04549175266666813,
+                "max": 0.046237519000001726,
+                "min": 0.04506801899999857
+            },
+            "memory": {
+                "avg": 1766.08203125,
+                "max": 1766.08203125,
+                "min": 1766.08203125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 51
+        },
+        {
+            "method": "Periodic Trigger",
+            "method_class": "<class 'd3bench.tools.river.PeriodicTrigger'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T13:55:17.909151",
+            "runtime": {
+                "avg": 0.00962376594543457,
+                "max": 0.010246515274047852,
+                "min": 0.00929403305053711
+            },
+            "cputime": {
+                "avg": 0.009399053000000398,
+                "max": 0.009423581000007175,
+                "min": 0.009378838999992922
+            },
+            "memory": {
+                "avg": 1766.08203125,
+                "max": 1766.08203125,
+                "min": 1766.08203125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": null,
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": 199
+        }
+    ]
+]

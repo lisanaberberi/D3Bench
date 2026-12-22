@@ -1,0 +1,346 @@
+[
+    [
+        {
+            "method": "Online Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineMaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:24:48.024223",
+            "runtime": {
+                "avg": 2.3963696161905923,
+                "max": 2.4325976371765137,
+                "min": 2.339912176132202
+            },
+            "cputime": {
+                "avg": 2.4491789906666668,
+                "max": 2.4693160989999967,
+                "min": 2.4285087940000025
+            },
+            "memory": {
+                "avg": 1777.9075520833333,
+                "max": 1777.99609375,
+                "min": 1777.86328125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.13918966054916382,
+                "temp_outside": 0.13918966054916382
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Online Least-Squares Density Difference",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineLeastSquaresDensityDifference'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:25:14.179003",
+            "runtime": {
+                "avg": 1.4467762311299641,
+                "max": 1.4568088054656982,
+                "min": 1.4353249073028564
+            },
+            "cputime": {
+                "avg": 1.439520287333328,
+                "max": 1.4445592769999962,
+                "min": 1.433407005999996
+            },
+            "memory": {
+                "avg": 1893.69140625,
+                "max": 1893.69140625,
+                "min": 1893.69140625
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.1567017138004303,
+                "temp_outside": 0.1567017138004303
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Online Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.alibi.OnlineCramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:25:53.590276",
+            "runtime": {
+                "avg": 0.1183159351348877,
+                "max": 0.1291205883026123,
+                "min": 0.11284160614013672
+            },
+            "cputime": {
+                "avg": 0.1096709350000064,
+                "max": 0.11008034100001396,
+                "min": 0.10942040999998426
+            },
+            "memory": {
+                "avg": 1916.4375,
+                "max": 1916.4375,
+                "min": 1916.4375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": -0.46740755438804626,
+                "temp_outside": 0.7660654187202454
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.alibi.ChiSquareTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:25:54.389527",
+            "runtime": {
+                "avg": 0.0371856689453125,
+                "max": 0.037390708923339844,
+                "min": 0.03679370880126953
+            },
+            "cputime": {
+                "avg": 0.03637686299998677,
+                "max": 0.03650634599995328,
+                "min": 0.03624106999996002
+            },
+            "memory": {
+                "avg": 1916.5,
+                "max": 1916.5,
+                "min": 1916.5
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 4037.834228515625,
+                "temp_outside": 4043.81005859375
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.alibi.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:25:55.153868",
+            "runtime": {
+                "avg": 0.03452547391255697,
+                "max": 0.03476858139038086,
+                "min": 0.03407740592956543
+            },
+            "cputime": {
+                "avg": 0.0341664683333344,
+                "max": 0.03442450599999347,
+                "min": 0.03391340799998943
+            },
+            "memory": {
+                "avg": 1916.5703125,
+                "max": 1916.5703125,
+                "min": 1916.5703125
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.08279503881931305,
+                "temp_outside": 0.09352433681488037
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Cram\u00e9r-von Mises Test",
+            "method_class": "<class 'd3bench.tools.alibi.CramerVonMisesTest'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:25:55.773302",
+            "runtime": {
+                "avg": 0.013713518778483072,
+                "max": 0.014047861099243164,
+                "min": 0.013527870178222656
+            },
+            "cputime": {
+                "avg": 0.013753729000010631,
+                "max": 0.014288316000033774,
+                "min": 0.013441483999997672
+            },
+            "memory": {
+                "avg": 1916.6640625,
+                "max": 1916.6640625,
+                "min": 1916.6640625
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 64.52740478515625,
+                "temp_outside": 51.61094665527344
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        },
+        {
+            "method": "Batch Maximum Mean Discrepancy",
+            "method_class": "<class 'd3bench.tools.alibi.MaximumMeanDiscrepancy'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:26:03.412013",
+            "runtime": {
+                "avg": 0.6979921658833822,
+                "max": 0.7375907897949219,
+                "min": 0.6738560199737549
+            },
+            "cputime": {
+                "avg": 4.190161685999992,
+                "max": 4.238396743999999,
+                "min": 4.1631922519999875
+            },
+            "memory": {
+                "avg": 1916.66796875,
+                "max": 1916.66796875,
+                "min": 1916.66796875
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.009368300437927246,
+                "temp_outside": 0.009368300437927246
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Least-Squares Density Difference",
+            "method_class": "<class 'd3bench.tools.alibi.LeastSquaresDensityDifference'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:26:04.979712",
+            "runtime": {
+                "avg": 0.049258788426717125,
+                "max": 0.059424400329589844,
+                "min": 0.04394197463989258
+            },
+            "cputime": {
+                "avg": 0.078901558000022,
+                "max": 0.08976649300001327,
+                "min": 0.07223638600004278
+            },
+            "memory": {
+                "avg": 1917.1484375,
+                "max": 1917.1484375,
+                "min": 1917.1484375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.01931147836148739,
+                "temp_outside": 0.01931147836148739
+            },
+            "n_reference_used": 1000,
+            "n_testing_used": 1000,
+            "drift_index": null
+        },
+        {
+            "method": "Mixed-Type Tabular Data",
+            "method_class": "<class 'd3bench.tools.alibi.MixedTypeTabularData'>",
+            "test_information": {
+                "framework": "Alibi-Detect",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 35088,
+                "len_testing": 70052
+            },
+            "time": "2026-08-07T14:26:05.858576",
+            "runtime": {
+                "avg": 0.0389708677927653,
+                "max": 0.03959059715270996,
+                "min": 0.03809976577758789
+            },
+            "cputime": {
+                "avg": 0.0389073620000128,
+                "max": 0.04162947500003611,
+                "min": 0.03713279400000147
+            },
+            "memory": {
+                "avg": 1917.2734375,
+                "max": 1917.2734375,
+                "min": 1917.2734375
+            },
+            "functional": {
+                "consumption": true,
+                "temp_outside": true
+            },
+            "statistic": {
+                "consumption": 0.08279503881931305,
+                "temp_outside": 0.09352433681488037
+            },
+            "n_reference_used": 35088,
+            "n_testing_used": 70052,
+            "drift_index": null
+        }
+    ]
+]

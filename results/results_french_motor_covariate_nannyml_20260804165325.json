@@ -1,0 +1,356 @@
+[
+    [
+        {
+            "method": "Jensen-Shannon Divergence Drift Detection",
+            "method_class": "<class 'd3bench.tools.nannyml.JensenShannonDivergenceDriftDetection'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:53:33.636223",
+            "runtime": {
+                "avg": 0.1639712651570638,
+                "max": 0.16983461380004883,
+                "min": 0.15950989723205566
+            },
+            "cputime": {
+                "avg": 0.17626357900000045,
+                "max": 0.18808230700000017,
+                "min": 0.1672559979999999
+            },
+            "memory": {
+                "avg": 1885.62109375,
+                "max": 1885.79296875,
+                "min": 1885.53515625
+            },
+            "functional": {
+                "Area": false,
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "VehBrand": false,
+                "VehGas": true,
+                "Density": false
+            },
+            "statistic": {
+                "Area": 0.5129922774063077,
+                "VehPower": 0.5125494691396274,
+                "VehAge": 0.5710452488984549,
+                "DrivAge": 0.628824655523716,
+                "BonusMalus": 0.37663985176776354,
+                "VehBrand": 0.7535656754310792,
+                "VehGas": 0.0900861050288766,
+                "Density": 0.4857847901352313
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Jensen-Shannon Divergence Drift Detection (Categorical)",
+            "method_class": "<class 'd3bench.tools.nannyml.JensenShannonDivergenceCategorical'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:53:42.038230",
+            "runtime": {
+                "avg": 0.16037869453430176,
+                "max": 0.1626133918762207,
+                "min": 0.15799355506896973
+            },
+            "cputime": {
+                "avg": 0.1601116633333343,
+                "max": 0.1612796120000013,
+                "min": 0.15833712799999944
+            },
+            "memory": {
+                "avg": 1888.7395833333333,
+                "max": 1895.1328125,
+                "min": 1885.54296875
+            },
+            "functional": {
+                "Area": false,
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "VehBrand": false,
+                "VehGas": true,
+                "Density": false
+            },
+            "statistic": {
+                "Area": 0.5129922774063077,
+                "VehPower": 0.5125494691396274,
+                "VehAge": 0.5710452488984549,
+                "DrivAge": 0.628824655523716,
+                "BonusMalus": 0.37663985176776354,
+                "VehBrand": 0.7535656754310792,
+                "VehGas": 0.0900861050288766,
+                "Density": 0.4857847901352313
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Wasserstein Distance",
+            "method_class": "<class 'd3bench.tools.nannyml.WassersteinDistance'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:53:50.433963",
+            "runtime": {
+                "avg": 0.18603754043579102,
+                "max": 0.18831467628479004,
+                "min": 0.18233036994934082
+            },
+            "cputime": {
+                "avg": 0.18441747066666755,
+                "max": 0.18633801000000005,
+                "min": 0.1810096109999968
+            },
+            "memory": {
+                "avg": 1895.2057291666667,
+                "max": 1895.20703125,
+                "min": 1895.203125
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": true,
+                "BonusMalus": false,
+                "Density": false
+            },
+            "statistic": {
+                "VehPower": 0.7223015973329703,
+                "VehAge": 6.038959195824364,
+                "DrivAge": 7.0708573418487,
+                "BonusMalus": 3.2663757296906017,
+                "Density": 1618.140018386576
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Hellinger Distance",
+            "method_class": "<class 'd3bench.tools.nannyml.HellingerDistance'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:53:58.653293",
+            "runtime": {
+                "avg": 0.16699862480163574,
+                "max": 0.16880297660827637,
+                "min": 0.16569304466247559
+            },
+            "cputime": {
+                "avg": 0.15938870766666943,
+                "max": 0.16183394800000173,
+                "min": 0.15698349900000608
+            },
+            "memory": {
+                "avg": 1895.2109375,
+                "max": 1895.2109375,
+                "min": 1895.2109375
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": false
+            },
+            "statistic": {
+                "VehPower": 0.48915965752117163,
+                "VehAge": 0.5489502005536008,
+                "DrivAge": 0.6053090031448665,
+                "BonusMalus": 0.3664678323031388,
+                "Density": 0.4443948803493488
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Hellinger Distance (Categorical)",
+            "method_class": "<class 'd3bench.tools.nannyml.HellingerDistanceCategorical'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:54:06.720285",
+            "runtime": {
+                "avg": 0.1603260040283203,
+                "max": 0.16170525550842285,
+                "min": 0.15824294090270996
+            },
+            "cputime": {
+                "avg": 0.1596707963333325,
+                "max": 0.16137300699999457,
+                "min": 0.15644566000000282
+            },
+            "memory": {
+                "avg": 1895.2109375,
+                "max": 1895.2109375,
+                "min": 1895.2109375
+            },
+            "functional": {
+                "Area": false,
+                "VehBrand": false,
+                "VehGas": true
+            },
+            "statistic": {
+                "Area": 0.4859347859381661,
+                "VehBrand": 0.7186279887506257,
+                "VehGas": 0.07503855316515678
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Kolmogorov-Smirnov Test",
+            "method_class": "<class 'd3bench.tools.nannyml.KolmogorovSmirnovTest'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:54:15.007455",
+            "runtime": {
+                "avg": 0.17737285296122232,
+                "max": 0.18027782440185547,
+                "min": 0.1746823787689209
+            },
+            "cputime": {
+                "avg": 0.17857185600000017,
+                "max": 0.18045483199999524,
+                "min": 0.17560945299999986
+            },
+            "memory": {
+                "avg": 1895.21484375,
+                "max": 1895.21484375,
+                "min": 1895.21484375
+            },
+            "functional": {
+                "VehPower": false,
+                "VehAge": false,
+                "DrivAge": false,
+                "BonusMalus": false,
+                "Density": false
+            },
+            "statistic": {
+                "VehPower": 0.2584095827743993,
+                "VehAge": 0.5949963614854479,
+                "DrivAge": 0.2548110946619736,
+                "BonusMalus": 0.14225674626183626,
+                "Density": 0.47927214143120095
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "Chi-square Test",
+            "method_class": "<class 'd3bench.tools.nannyml.ChiSquareTest'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:54:19.685532",
+            "runtime": {
+                "avg": 0.10321895281473796,
+                "max": 0.10675740242004395,
+                "min": 0.09940624237060547
+            },
+            "cputime": {
+                "avg": 0.10178211666666688,
+                "max": 0.10359916699999872,
+                "min": 0.09987437000000199
+            },
+            "memory": {
+                "avg": 1895.53515625,
+                "max": 1895.53515625,
+                "min": 1895.53515625
+            },
+            "functional": {
+                "Area": true,
+                "VehBrand": true,
+                "VehGas": true
+            },
+            "statistic": {
+                "Area": 7090.941431245752,
+                "VehBrand": 32943.30642744673,
+                "VehGas": 705.5073016255365
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        },
+        {
+            "method": "L-Infinity Distance",
+            "method_class": "<class 'd3bench.tools.nannyml.LInfinityDistance'>",
+            "test_information": {
+                "framework": "NannyML",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T16:54:24.031988",
+            "runtime": {
+                "avg": 0.09135119120279948,
+                "max": 0.09423589706420898,
+                "min": 0.08731651306152344
+            },
+            "cputime": {
+                "avg": 0.09368750200000402,
+                "max": 0.09691870400000369,
+                "min": 0.08880013200000292
+            },
+            "memory": {
+                "avg": 1895.6015625,
+                "max": 1895.6015625,
+                "min": 1895.6015625
+            },
+            "functional": {
+                "Area": false,
+                "VehBrand": false,
+                "VehGas": true
+            },
+            "statistic": {
+                "Area": 0.2657352551212996,
+                "VehBrand": 0.7661563666221743,
+                "VehGas": 0.10535567621436953
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": null
+        }
+    ]
+]

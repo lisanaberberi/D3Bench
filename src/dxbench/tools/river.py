@@ -6,7 +6,7 @@ from abc import ABC, abstractmethod
 import numpy as np
 from river import drift
 
-from d3bench import utils
+from dxbench import utils
 
 
 # Online Supervised Concept Drift Detection
@@ -40,7 +40,7 @@ class BaseOnlineTest(utils.BaseTestMethod, ABC):
         # DDM/EDDM/HDDM (error_stream_only) under an unsupervised one.
         self._guard_error_stream()
         # Supervised concept-drift path (drift_type == "concept"): the shared
-        # classifier is already trained (d3bench.supervised); the detector
+        # classifier is already trained (dxbench.supervised); the detector
         # self-calibrates on the TEST error stream (see test()). No warm-up on
         # the reference error stream -- see the note in frouros.py
         # BaseOnlineCD.fit (avoids latching the verdict on reference-stream

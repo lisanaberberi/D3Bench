@@ -7,8 +7,8 @@ from frouros.callbacks.batch import PermutationTestDistanceBased
 from frouros.detectors import concept_drift, data_drift
 import numpy as np
 
-from d3bench import utils
-from d3bench.config import SIGNIFICANCE_LEVEL
+from dxbench import utils
+from dxbench.config import SIGNIFICANCE_LEVEL
 from frouros.utils.kernels import rbf_kernel
 
 from scipy.stats import PermutationMethod
@@ -107,7 +107,7 @@ class BaseOnlineCD(utils.BaseTestMethod, ABC):
         # error stream -- e.g. KSWIN under a supervised run.
         self._guard_error_stream()
         # Supervised concept-drift path (drift_type == "concept"): the shared
-        # classifier is already trained (d3bench.supervised), so fit has nothing
+        # classifier is already trained (dxbench.supervised), so fit has nothing
         # to do here -- the detector self-calibrates its baseline error rate on
         # the first `min_num_instances` of the TEST error stream (see test()),
         # exactly as Frouros's canonical Elec2/DDM example streams only the test

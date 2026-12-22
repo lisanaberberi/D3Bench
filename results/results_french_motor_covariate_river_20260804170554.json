@@ -1,0 +1,177 @@
+[
+    [
+        {
+            "method": "Adaptive Windowing",
+            "method_class": "<class 'd3bench.tools.river.AdaptiveWindowing'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:05:58.531853",
+            "runtime": {
+                "avg": 0.32834577560424805,
+                "max": 0.3518524169921875,
+                "min": 0.31440114974975586
+            },
+            "cputime": {
+                "avg": 0.32451275000000085,
+                "max": 0.33622285800000107,
+                "min": 0.3174332470000003
+            },
+            "memory": {
+                "avg": 1844.2864583333333,
+                "max": 1844.375,
+                "min": 1844.2421875
+            },
+            "functional": {
+                "Area": true,
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "VehBrand": true,
+                "VehGas": true,
+                "Density": true
+            },
+            "statistic": null,
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": 247
+        },
+        {
+            "method": "Online Kolmogorov-Smirnov",
+            "method_class": "<class 'd3bench.tools.river.OnlineKolmogorovSmirnov'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:08:41.971563",
+            "runtime": {
+                "avg": 17.093508164087932,
+                "max": 17.224735260009766,
+                "min": 16.908509254455566
+            },
+            "cputime": {
+                "avg": 15.802735729999995,
+                "max": 16.463546491999992,
+                "min": 15.405503187999997
+            },
+            "memory": {
+                "avg": 1844.27734375,
+                "max": 1844.27734375,
+                "min": 1844.27734375
+            },
+            "functional": {
+                "Area": true,
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "VehBrand": true,
+                "VehGas": true,
+                "Density": true
+            },
+            "statistic": {
+                "Area": 0.0025300622362698397,
+                "VehPower": 0.0025300622362698397,
+                "VehAge": 0.0025300622362698397,
+                "DrivAge": 0.0025300622362698397,
+                "BonusMalus": 0.0025300622362698397,
+                "VehBrand": 0.0025300622362698397,
+                "VehGas": 0.0025300622362698397,
+                "Density": 0.0025300622362698397
+            },
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": 205
+        },
+        {
+            "method": "Page-Hinkley Test",
+            "method_class": "<class 'd3bench.tools.river.PageHinkleyTest'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:08:44.097359",
+            "runtime": {
+                "avg": 0.13342698415120444,
+                "max": 0.13402032852172852,
+                "min": 0.1325395107269287
+            },
+            "cputime": {
+                "avg": 0.131843066999996,
+                "max": 0.13226097899999445,
+                "min": 0.13140478500000086
+            },
+            "memory": {
+                "avg": 1844.27734375,
+                "max": 1844.27734375,
+                "min": 1844.27734375
+            },
+            "functional": {
+                "Area": true,
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "VehBrand": true,
+                "VehGas": true,
+                "Density": true
+            },
+            "statistic": null,
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": 19
+        },
+        {
+            "method": "Periodic Trigger",
+            "method_class": "<class 'd3bench.tools.river.PeriodicTrigger'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 513946,
+                "len_testing": 164067
+            },
+            "time": "2026-08-04T17:08:44.966474",
+            "runtime": {
+                "avg": 0.02954713503519694,
+                "max": 0.02997875213623047,
+                "min": 0.02929377555847168
+            },
+            "cputime": {
+                "avg": 0.030178155333336083,
+                "max": 0.03151588400001515,
+                "min": 0.02925890099999151
+            },
+            "memory": {
+                "avg": 1844.27734375,
+                "max": 1844.27734375,
+                "min": 1844.27734375
+            },
+            "functional": {
+                "Area": true,
+                "VehPower": true,
+                "VehAge": true,
+                "DrivAge": true,
+                "BonusMalus": true,
+                "VehBrand": true,
+                "VehGas": true,
+                "Density": true
+            },
+            "statistic": null,
+            "n_reference_used": 513946,
+            "n_testing_used": 164067,
+            "drift_index": 199
+        }
+    ]
+]

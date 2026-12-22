@@ -1,0 +1,277 @@
+[
+    [
+        {
+            "method": "Adaptive Windowing",
+            "method_class": "<class 'd3bench.tools.river.AdaptiveWindowing'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 31718,
+                "len_testing": 13594
+            },
+            "time": "2026-07-27T15:55:26.537643",
+            "runtime": {
+                "avg": 0.0364068349202474,
+                "max": 0.04669189453125,
+                "min": 0.022218704223632812
+            },
+            "cputime": {
+                "avg": 0.021485871333332796,
+                "max": 0.021530391999998955,
+                "min": 0.021418168000000293
+            },
+            "memory": {
+                "avg": 1754.31640625,
+                "max": 1754.31640625,
+                "min": 1754.31640625
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 223
+        },
+        {
+            "method": "Drift Detection Method",
+            "method_class": "<class 'd3bench.tools.river.DriftDetectionMethod'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 31718,
+                "len_testing": 13594
+            },
+            "time": "2026-07-27T15:55:26.936698",
+            "runtime": {
+                "avg": 0.005248864491780599,
+                "max": 0.005293130874633789,
+                "min": 0.0051996707916259766
+            },
+            "cputime": {
+                "avg": 0.005177145666665457,
+                "max": 0.005272571999999087,
+                "min": 0.005009176999998033
+            },
+            "memory": {
+                "avg": 1754.31640625,
+                "max": 1754.31640625,
+                "min": 1754.31640625
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 33
+        },
+        {
+            "method": "Early Drift Detection Method",
+            "method_class": "<class 'd3bench.tools.river.EarlyDriftDetectionMethod'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 31718,
+                "len_testing": 13594
+            },
+            "time": "2026-07-27T15:55:27.309577",
+            "runtime": {
+                "avg": 0.003547112147013346,
+                "max": 0.0036160945892333984,
+                "min": 0.0034589767456054688
+            },
+            "cputime": {
+                "avg": 0.0036028663333335467,
+                "max": 0.003631230999999957,
+                "min": 0.003564580999999123
+            },
+            "memory": {
+                "avg": 1754.31640625,
+                "max": 1754.31640625,
+                "min": 1754.31640625
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 107
+        },
+        {
+            "method": "Hoeffding's Drift Detection Method Test-A",
+            "method_class": "<class 'd3bench.tools.river.HoeffdingDriftDetectionMethodTestA'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 31718,
+                "len_testing": 13594
+            },
+            "time": "2026-07-27T15:55:28.643209",
+            "runtime": {
+                "avg": 0.08380579948425293,
+                "max": 0.08456659317016602,
+                "min": 0.08303236961364746
+            },
+            "cputime": {
+                "avg": 0.08527254166666627,
+                "max": 0.08531638099999839,
+                "min": 0.08524558599999921
+            },
+            "memory": {
+                "avg": 1754.31640625,
+                "max": 1754.31640625,
+                "min": 1754.31640625
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 54
+        },
+        {
+            "method": "Hoeffding's Drift Detection Method Test-W",
+            "method_class": "<class 'd3bench.tools.river.HoeffdingDriftDetectionMethodTestW'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 31718,
+                "len_testing": 13594
+            },
+            "time": "2026-07-27T15:55:30.079560",
+            "runtime": {
+                "avg": 0.09160359700520833,
+                "max": 0.09213852882385254,
+                "min": 0.09131574630737305
+            },
+            "cputime": {
+                "avg": 0.09341898933333444,
+                "max": 0.09646812400000115,
+                "min": 0.09117323400000288
+            },
+            "memory": {
+                "avg": 1754.31640625,
+                "max": 1754.31640625,
+                "min": 1754.31640625
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 127
+        },
+        {
+            "method": "Page-Hinkley Test",
+            "method_class": "<class 'd3bench.tools.river.PageHinkleyTest'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 31718,
+                "len_testing": 13594
+            },
+            "time": "2026-07-27T15:55:30.528875",
+            "runtime": {
+                "avg": 0.005684852600097656,
+                "max": 0.005730867385864258,
+                "min": 0.0055997371673583984
+            },
+            "cputime": {
+                "avg": 0.005647467666666017,
+                "max": 0.005730327999998508,
+                "min": 0.005595304999999939
+            },
+            "memory": {
+                "avg": 1754.31640625,
+                "max": 1754.31640625,
+                "min": 1754.31640625
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 660
+        },
+        {
+            "method": "Periodic Trigger",
+            "method_class": "<class 'd3bench.tools.river.PeriodicTrigger'>",
+            "test_information": {
+                "framework": "River",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 31718,
+                "len_testing": 13594
+            },
+            "time": "2026-07-27T15:55:30.924397",
+            "runtime": {
+                "avg": 0.0019800662994384766,
+                "max": 0.002020597457885742,
+                "min": 0.0019388198852539062
+            },
+            "cputime": {
+                "avg": 0.0019903246666655625,
+                "max": 0.002007082999998744,
+                "min": 0.00196192900000014
+            },
+            "memory": {
+                "avg": 1754.31640625,
+                "max": 1754.31640625,
+                "min": 1754.31640625
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 299
+        }
+    ]
+]

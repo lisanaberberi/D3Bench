@@ -15,10 +15,10 @@ from pydantic import Field
 from pydantic_settings import SettingsConfigDict
 from rich.logging import RichHandler
 
-import d3bench
-from d3bench import Criteria, Datafile, Framework
-from d3bench.scenario import Scenario
-from d3bench.utils import BaseArguments
+import dxbench
+from dxbench import Criteria, Datafile, Framework
+from dxbench.scenario import Scenario
+from dxbench.utils import BaseArguments
 
 # pylint: disable=too-few-public-methods
 
@@ -96,15 +96,15 @@ def main(args: Arguments) -> None:
         run_tools = scenario.run.tools
         results = scenario.run_benchmark()
     else:
-        logger.info("Loading dataset and tools from d3bench")
-        data = d3bench.DATASETS[args.datafile].split_data()
-        tools = [d3bench.TOOLS[tool](data) for tool in args.tools]
+        logger.info("Loading dataset and tools from dxbench")
+        data = dxbench.DATASETS[args.datafile].split_data()
+        tools = [dxbench.TOOLS[tool](data) for tool in args.tools]
         dataset_slug = args.datafile
         run_tools = list(args.tools)
 
         logger.info("Loading the benchmarks with the given criteria")
         logger.debug("Criteria: %s", args.criteria)
-        results = d3bench.Results(tools, args.criteria)
+        results = dxbench.Results(tools, args.criteria)
     logger.debug("Results: %s", results)
 
     output = args.output

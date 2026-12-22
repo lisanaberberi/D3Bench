@@ -1,0 +1,433 @@
+[
+    [
+        {
+            "method": "Cumulative Sum Control Chart",
+            "method_class": "<class 'd3bench.tools.frouros.CumulativeSumControlChart'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:08.119038",
+            "runtime": {
+                "avg": 0.02393031120300293,
+                "max": 0.024800539016723633,
+                "min": 0.02334451675415039
+            },
+            "cputime": {
+                "avg": 0.12018153233333291,
+                "max": 0.3033305540000004,
+                "min": 0.02359080499999955
+            },
+            "memory": {
+                "avg": 1754.7421875,
+                "max": 1754.7421875,
+                "min": 1754.7421875
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 1336
+        },
+        {
+            "method": "Geometric Moving Average",
+            "method_class": "<class 'd3bench.tools.frouros.GeometricMovingAverage'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:08.642634",
+            "runtime": {
+                "avg": 0.013978163401285807,
+                "max": 0.01407313346862793,
+                "min": 0.013883829116821289
+            },
+            "cputime": {
+                "avg": 0.014020876666666737,
+                "max": 0.014147486000000598,
+                "min": 0.013934735999999504
+            },
+            "memory": {
+                "avg": 1754.7421875,
+                "max": 1754.7421875,
+                "min": 1754.7421875
+            },
+            "functional": {
+                "day": false,
+                "period": false,
+                "nswprice": false,
+                "nswdemand": false,
+                "vicprice": false,
+                "vicdemand": false,
+                "transfer": false,
+                "class": false
+            },
+            "statistic": null,
+            "drift_index": null
+        },
+        {
+            "method": "Page-Hinkley Test",
+            "method_class": "<class 'd3bench.tools.frouros.PageHinkleyTest'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:09.201261",
+            "runtime": {
+                "avg": 0.014431158701578775,
+                "max": 0.014620065689086914,
+                "min": 0.014265298843383789
+            },
+            "cputime": {
+                "avg": 0.01449079533333375,
+                "max": 0.01464439000000084,
+                "min": 0.014226974999999698
+            },
+            "memory": {
+                "avg": 1754.7421875,
+                "max": 1754.7421875,
+                "min": 1754.7421875
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 1697
+        },
+        {
+            "method": "Drift Detection Method",
+            "method_class": "<class 'd3bench.tools.frouros.DriftDetectionMethod'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:09.776631",
+            "runtime": {
+                "avg": 0.025200446446736652,
+                "max": 0.0254819393157959,
+                "min": 0.02481365203857422
+            },
+            "cputime": {
+                "avg": 0.025055851666666722,
+                "max": 0.02541193400000097,
+                "min": 0.024363455999999672
+            },
+            "memory": {
+                "avg": 1754.7421875,
+                "max": 1754.7421875,
+                "min": 1754.7421875
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 1192
+        },
+        {
+            "method": "EWMA Concept Drift Detection Warning",
+            "method_class": "<class 'd3bench.tools.frouros.EWMAConceptDriftDetectionWarning'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:10.644859",
+            "runtime": {
+                "avg": 0.04952216148376465,
+                "max": 0.051939964294433594,
+                "min": 0.04581189155578613
+            },
+            "cputime": {
+                "avg": 0.04905802333333279,
+                "max": 0.05060529600000052,
+                "min": 0.046215760999999134
+            },
+            "memory": {
+                "avg": 1754.75,
+                "max": 1754.75,
+                "min": 1754.75
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 1100
+        },
+        {
+            "method": "Early Drift Detection Method",
+            "method_class": "<class 'd3bench.tools.frouros.EarlyDriftDetectionMethod'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:11.179277",
+            "runtime": {
+                "avg": 0.017333269119262695,
+                "max": 0.017645835876464844,
+                "min": 0.01700758934020996
+            },
+            "cputime": {
+                "avg": 0.01742320733333358,
+                "max": 0.01760395700000217,
+                "min": 0.01715243299999969
+            },
+            "memory": {
+                "avg": 1754.75,
+                "max": 1754.75,
+                "min": 1754.75
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 2457
+        },
+        {
+            "method": "Hoeffding's Drift Detection Method Test-A",
+            "method_class": "<class 'd3bench.tools.frouros.HoeffdingDriftDetectionMethodTestA'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:12.200027",
+            "runtime": {
+                "avg": 0.05950681368509928,
+                "max": 0.06078505516052246,
+                "min": 0.05735278129577637
+            },
+            "cputime": {
+                "avg": 0.062372540333332914,
+                "max": 0.07018450200000004,
+                "min": 0.057908607999998196
+            },
+            "memory": {
+                "avg": 1754.75,
+                "max": 1754.75,
+                "min": 1754.75
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 1146
+        },
+        {
+            "method": "Hoeffding's Drift Detection Method Test-W",
+            "method_class": "<class 'd3bench.tools.frouros.HoeffdingDriftDetectionMethodTestW'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:13.259323",
+            "runtime": {
+                "avg": 0.06293185551961263,
+                "max": 0.06460976600646973,
+                "min": 0.05999612808227539
+            },
+            "cputime": {
+                "avg": 0.0628528466666675,
+                "max": 0.06423264500000059,
+                "min": 0.060309779000000674
+            },
+            "memory": {
+                "avg": 1754.75,
+                "max": 1754.75,
+                "min": 1754.75
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 1102
+        },
+        {
+            "method": "Reactive Drift Detection Method",
+            "method_class": "<class 'd3bench.tools.frouros.ReactiveDriftDetectionMethod'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:14.086365",
+            "runtime": {
+                "avg": 0.04586068789164225,
+                "max": 0.04678153991699219,
+                "min": 0.04439234733581543
+            },
+            "cputime": {
+                "avg": 0.045741353333333734,
+                "max": 0.046469308000002485,
+                "min": 0.04438928699999778
+            },
+            "memory": {
+                "avg": 1754.75,
+                "max": 1754.75,
+                "min": 1754.75
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 192
+        },
+        {
+            "method": "Adaptive Windowing",
+            "method_class": "<class 'd3bench.tools.frouros.AdaptiveWindowing'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:15.833624",
+            "runtime": {
+                "avg": 0.11466415723164876,
+                "max": 0.11590862274169922,
+                "min": 0.1137237548828125
+            },
+            "cputime": {
+                "avg": 0.11430809333333396,
+                "max": 0.1152319559999988,
+                "min": 0.11340072700000192
+            },
+            "memory": {
+                "avg": 1754.75,
+                "max": 1754.75,
+                "min": 1754.75
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 1919
+        },
+        {
+            "method": "Statistical Test of Equal Proportions Detection",
+            "method_class": "<class 'd3bench.tools.frouros.StatisticalTestEqualProportionsDetection'>",
+            "test_information": {
+                "framework": "Frouros",
+                "run_on_vm": false,
+                "repetitions": 3,
+                "len_reference": 19171,
+                "len_testing": 8217
+            },
+            "time": "2026-07-28T15:06:19.349864",
+            "runtime": {
+                "avg": 0.3466804027557373,
+                "max": 0.3716740608215332,
+                "min": 0.29694104194641113
+            },
+            "cputime": {
+                "avg": 0.3473496419999999,
+                "max": 0.37508538999999885,
+                "min": 0.2947814409999978
+            },
+            "memory": {
+                "avg": 1754.75390625,
+                "max": 1754.75390625,
+                "min": 1754.75390625
+            },
+            "functional": {
+                "day": true,
+                "period": true,
+                "nswprice": true,
+                "nswdemand": true,
+                "vicprice": true,
+                "vicdemand": true,
+                "transfer": true,
+                "class": true
+            },
+            "statistic": null,
+            "drift_index": 2007
+        }
+    ]
+]

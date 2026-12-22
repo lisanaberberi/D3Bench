@@ -9,8 +9,8 @@ from pydantic import Field
 from pydantic_settings import BaseSettings
 from scipy.io import arff as scipy_arff
 
-from d3bench import config
-from d3bench.utils import Data, DriftType
+from dxbench import config
+from dxbench.utils import Data, DriftType
 
 # pylint: disable=too-few-public-methods
 
@@ -409,7 +409,7 @@ class DataElec2(Dataset):
     already min-max normalized to [0, 1] rather than real timestamps, so
     Options.boundary (a calendar date) cannot apply here either. Unlike
     those two, the file's row order *is* chronological, so this scenario
-    self-configures (see d3bench.scenario._SELF_CONFIGURING_DATASETS) on a
+    self-configures (see dxbench.scenario._SELF_CONFIGURING_DATASETS) on a
     fixed first-70%/last-30% split by row order -- the standard train/test
     split used for this dataset in the concept-drift benchmark literature.
     The split stays chronological (not random) on purpose: Elec2's actual
@@ -518,7 +518,7 @@ class DataElec2Injected(DataElec2):
 
     **``inject_fraction`` must exceed ``train_fraction``** (both are
     fractions *of the slice*) -- see the guard in ``inject_concept_drift``.
-    The concept path (d3bench.supervised) trains on the reference split and
+    The concept path (dxbench.supervised) trains on the reference split and
     streams the *testing* errors to the detectors, so an onset placed before
     the split is off-screen: the detectors would watch a uniformly
     post-flip, stationary error signal with no change point in it, and any
@@ -569,7 +569,7 @@ class DataElec2Injected(DataElec2):
                 f"train_fraction={self.train_fraction}: an onset at or before the "
                 "split falls in the reference window, which the concept-drift "
                 "detectors never see (they stream testing errors only, see "
-                "d3bench.supervised) -- the injected drift would be undetectable "
+                "dxbench.supervised) -- the injected drift would be undetectable "
                 "by construction. See DataElec2Injected's docstring."
             )
 

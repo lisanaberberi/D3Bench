@@ -9,7 +9,7 @@ import pandas as pd
 from evidently.future.metrics import ValueDrift
 from evidently.future.report import Report
 
-from d3bench import utils
+from dxbench import utils
 
 from evidently.future.datasets import Dataset as EDataset
 from evidently.future.datasets import DataDefinition as EDataDefinition

@@ -1,19 +1,19 @@
-"""Configuration settings for the d3bench package."""
+"""Configuration settings for the dxbench package."""
 
 import os
 from pathlib import Path
 from typing import Literal, TypeAlias, Union
 
-from d3bench import methods
-from d3bench.utils import DriftType
+from dxbench import methods
+from dxbench.utils import DriftType
 
 # pylint: disable=too-few-public-methods
 
 
-# The D3Bench project root (this file is src/d3bench/config.py). The
+# The D3Bench project root (this file is src/dxbench/config.py). The
 # datafiles/, results/ and scenarios/ directories live next to it, not inside
 # the package, and every path below used to be interpreted against the process
-# cwd -- which broke `import d3bench` from anywhere but the project root (e.g.
+# cwd -- which broke `import dxbench` from anywhere but the project root (e.g.
 # a notebook in scripts/, where a Jupyter kernel starts).
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -88,12 +88,12 @@ Criteria: TypeAlias = Literal[
 SIGNIFICANCE_LEVEL = 0.05
 
 
-# Names match the four Tool.*_methods attribute prefixes (see d3bench.tools.Tool).
+# Names match the four Tool.*_methods attribute prefixes (see dxbench.tools.Tool).
 MethodFamily: TypeAlias = Literal["online_cd", "online_dd", "batch_cd", "batch_dd"]
 
 _ALL_FAMILIES: frozenset[MethodFamily] = frozenset({"online_cd", "online_dd", "batch_cd", "batch_dd"})
 
-# Which method families run for each scenario drift_type (see d3bench.scenario
+# Which method families run for each scenario drift_type (see dxbench.scenario
 # .resolved_families; overridable per-scenario via [run].method_families).
 #
 # Only "concept" is actually restricted, to {online_cd, batch_cd}: those are
@@ -109,7 +109,7 @@ _ALL_FAMILIES: frozenset[MethodFamily] = frozenset({"online_cd", "online_dd", "b
 # /OnlineLeastSquaresDensityDifference/OnlineCramerVonMisesTest and every one
 # of River's online methods are filed under online_cd purely because no
 # online_dd enum member exists for them yet (see the comments in
-# d3bench.tools.AlibiDetect/River), even though they test P(X) like their
+# dxbench.tools.AlibiDetect/River), even though they test P(X) like their
 # batch_dd cousins. Restricting covariate/prior would silently drop those
 # already-published results (all of River's contribution, most of Frouros's,
 # some of Alibi-Detect's) for no semantic gain.
