@@ -29,9 +29,9 @@ dependencies = { file = "requirements.txt" }
 
 
 [project.urls]
-homepage = "https://github.com/lisanaberberi/DXBench"
-repository = "https://github.com/lisanaberberi/DXBench"
-issue_tracker = "https://github.com/lisanaberberi/DXBench/issues"
+homepage = "https://github.com/m-team-kit/DXBench"
+repository = "https://github.com/m-team-kit/DXBench"
+issue_tracker = "https://github.com/m-team-kit/DXBench/issues"
 "Original project" = "https://github.com/mohamedyd/D3Bench"
 
 

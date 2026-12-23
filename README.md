@@ -102,7 +102,7 @@ and the timing/memory statistics.
 
 ## Structure
 
-![DXBench architecture](https://raw.githubusercontent.com/lisanaberberi/DXBench/main/benchmark-highlevel.jpg)
+![DXBench architecture](https://raw.githubusercontent.com/m-team-kit/DXBench/main/benchmark-highlevel.jpg)
 
 * **src/dxbench** — the installable package.
   * **config.py** — available frameworks, datasets and criteria; which method families each drift type resolves to.
@@ -184,7 +184,7 @@ holds for reference and testing splits of different sizes.
 
 ## License
 
-Apache License 2.0 — see [LICENSE](https://github.com/lisanaberberi/DXBench/blob/main/LICENSE).
+Apache License 2.0 — see [LICENSE](https://github.com/m-team-kit/DXBench/blob/main/LICENSE).
 
 
 ## Authors and acknowledgements
