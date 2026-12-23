@@ -186,7 +186,7 @@ Apache License 2.0 — see [LICENSE](LICENSE).
 
 ## Authors and acknowledgements
 
-DXBench is developed by Lisana Berberi and Borja Esteban.
+DXBench is developed by Lisana Berberi and Borja Esteban Sanchis.
 
 It is derived from [D3Bench](https://github.com/mohamedyd/D3Bench) by Rieke Mueller,
 Mohamed Abdelaal and contributors, the code for the paper

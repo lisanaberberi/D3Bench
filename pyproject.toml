@@ -8,7 +8,7 @@ name = "dxbench"
 description = "Benchmark of open-source drift detection tools"
 authors = [
     { name = "Lisana Berberi", email = "lisana.berberi@kit.edu" },
-    { name = "Borja Esteban" , email = "boressan@outlook.com"},
+    { name = "Borja Esteban Sanchis" , email = "boressan@outlook.com"},
 ]
 license = { text = "Apache License 2.0" }
 keywords = ["data quality", "data distribution drift", "ML pipelines"]
