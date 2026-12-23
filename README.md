@@ -99,7 +99,7 @@ and the timing/memory statistics.
 
 ## Structure
 
-![](benchmark-highlevel.png)
+![](benchmark-highlevel.jpg)
 
 * **src/dxbench** — the installable package.
   * **config.py** — available frameworks, datasets and criteria; which method families each drift type resolves to.
