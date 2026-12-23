@@ -66,7 +66,10 @@ def enum_display_names() -> dict[tuple[str, str], str]:
     for m in re.finditer(r"class (\w+)\(StrEnum\):(.*?)(?=\nclass |\Z)", src, re.S):
         enum, body = m.group(1), m.group(2)
         for line in body.splitlines():
-            mm = re.match(r'\s*([A-Z][A-Z0-9_]*) = "(.*)"\s*$', line)
+            # Allow a trailing comment: methods.py annotates some members
+            # (e.g. EPPS_SINGLETON_TEST = "..." # characteristic-function based),
+            # and requiring end-of-line after the quote silently dropped them.
+            mm = re.match(r'\s*([A-Z][A-Z0-9_]*) = "([^"]*)"\s*(?:#.*)?$', line)
             if mm:
                 out[(enum, mm.group(1))] = mm.group(2)
     return out
