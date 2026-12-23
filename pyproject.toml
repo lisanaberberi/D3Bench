@@ -5,8 +5,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dxbench"
-description = "Source code of the thesis work carried out at Software AG"
-authors = [{ name = "Rieke Mueller", email = "rieke_mueller@softwareag.com" }]
+description = "Benchmark of open-source drift detection tools"
+authors = [
+    { name = "Lisana Berberi", email = "lisana.berberi@kit.edu" },
+    { name = "Borja Esteban" , email = "boressan@outlook.com"},
+]
 license = { text = "Apache License 2.0" }
 keywords = ["data quality", "data distribution drift", "ML pipelines"]
 readme = "README.md"
@@ -29,12 +32,10 @@ dependencies = { file = "requirements.txt" }
 
 
 [project.urls]
-homepage = "https://github.com/mohamedyd/D3Bench"
-documentation = "https://your_project_docs_url"
-repository = "https://github.com/mohamedyd/D3Bench"
-changelog = "https://your_project_changelog_url"
-issue_tracker = "https://github.com/mohamedyd/D3Bench/issues"
-source = "https://github.com/mohamedyd/D3Bench"
+homepage = "https://github.com/lisanaberberi/DXBench"
+repository = "https://github.com/lisanaberberi/DXBench"
+issue_tracker = "https://github.com/lisanaberberi/DXBench/issues"
+"Original project" = "https://github.com/mohamedyd/D3Bench"
 
 
 [tool.mypy]

@@ -182,3 +182,12 @@ holds for reference and testing splits of different sizes.
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE).
+
+
+## Authors and acknowledgements
+
+DXBench is developed by Lisana Berberi and Borja Esteban.
+
+It is derived from [D3Bench](https://github.com/mohamedyd/D3Bench) by Rieke Mueller,
+Mohamed Abdelaal and contributors, the code for the paper
+[Open-Source Drift Detection Tools in Action: Insights from Two Use Cases](https://arxiv.org/abs/2404.18673).
