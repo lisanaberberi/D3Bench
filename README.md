@@ -1,4 +1,5 @@
 # DXBench: Benchmarking Open Source Tools for Dataset Drift Detection
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25571889.svg)](https://doi.org/10.5281/zenodo.25571889)
 
 **DXBench** stands for **D**rift detection across **X** tools, **Bench**marked. The X is
 the number of supported tools: five are compared today, and more can be added.

@@ -3,6 +3,8 @@ message: "If you use DXBench, please cite it as below."
 type: software
 title: "DXBench: an extensible benchmark of open-source drift detection tools"
 version: 1.0.0
+doi: 10.5281/zenodo.25571890
+date-released: 2026-12-23
 license: Apache-2.0
 repository-code: "https://github.com/m-team-kit/DXBench"
 authors:
