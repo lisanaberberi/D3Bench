@@ -38,5 +38,6 @@ class Results(Mapping):
 
     def save_json(self, output: str) -> None:
         """Save the results to a file."""
+        results_path.mkdir(parents=True, exist_ok=True)
         with open(results_path / f"{output}.json", "w", encoding="utf-8") as f:
             json.dump(list(self), f, default=pydantic_encoder, indent=4)

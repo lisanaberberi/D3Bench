@@ -3,6 +3,7 @@ This module contains the configuration of the datasets and tools used in the
 benchmarking process.
 """
 
+from collections.abc import Iterator, Mapping
 from pathlib import Path
 from typing import Type
 
@@ -56,17 +57,31 @@ _CANONICAL_SCENARIOS: dict[Datafile, Path] = {
 }
 
 
-def _load_datasets() -> dict[Datafile, Dataset]:
-    """Instantiate DATASETS from each dataset's canonical scenario TOML.
+class _LazyDatasets(Mapping):
+    """Datasets keyed by datafile name, each read from disk on first access.
 
-    Local import: dxbench.scenario itself does `from dxbench import
-    DATASET_CLASSES, TOOLS`, so importing it at module scope (before those
-    two names exist) would deadlock this circular import.
+    Reading them all at import time needed every scenario TOML and datafile to
+    be present, so `import dxbench` failed outside a full checkout.
     """
-    from dxbench.scenario import Scenario  # pylint: disable=import-outside-toplevel
 
-    return {name: Scenario.from_toml(path).load_dataset() for name, path in _CANONICAL_SCENARIOS.items()}
+    def __init__(self) -> None:
+        self._loaded: dict[Datafile, Dataset] = {}
+
+    def __getitem__(self, name: Datafile) -> Dataset:
+        # Local import: dxbench.scenario itself imports DATASET_CLASSES and
+        # TOOLS from this module.
+        from dxbench.scenario import Scenario  # pylint: disable=import-outside-toplevel
+
+        if name not in self._loaded:
+            self._loaded[name] = Scenario.from_toml(_CANONICAL_SCENARIOS[name]).load_dataset()
+        return self._loaded[name]
+
+    def __iter__(self) -> Iterator[Datafile]:
+        return iter(_CANONICAL_SCENARIOS)
+
+    def __len__(self) -> int:
+        return len(_CANONICAL_SCENARIOS)
 
 
 # Initialize the datasets constant (plain-CLI path with fixed defaults).
-DATASETS: dict[Datafile, Dataset] = _load_datasets()
+DATASETS: Mapping[Datafile, Dataset] = _LazyDatasets()

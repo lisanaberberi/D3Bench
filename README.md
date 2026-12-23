@@ -1,5 +1,8 @@
 # DXBench: Benchmarking Open Source Tools for Dataset Drift Detection
 
+**DXBench** stands for **D**rift detection across **X** tools, **Bench**marked. The X is
+the number of supported tools: five are compared today, and more can be added.
+
 DXBench compares open-source drift detection frameworks on common ground: the same
 data splits, the same monitored columns, and the same measurements, so that differences
 in the results are differences between *detectors* rather than between the ways they
@@ -99,7 +102,7 @@ and the timing/memory statistics.
 
 ## Structure
 
-![](benchmark-highlevel.jpg)
+![DXBench architecture](https://raw.githubusercontent.com/lisanaberberi/DXBench/main/benchmark-highlevel.jpg)
 
 * **src/dxbench** — the installable package.
   * **config.py** — available frameworks, datasets and criteria; which method families each drift type resolves to.
@@ -181,7 +184,7 @@ holds for reference and testing splits of different sizes.
 
 ## License
 
-Apache License 2.0 — see [LICENSE](LICENSE).
+Apache License 2.0 — see [LICENSE](https://github.com/lisanaberberi/DXBench/blob/main/LICENSE).
 
 
 ## Authors and acknowledgements

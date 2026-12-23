@@ -15,7 +15,10 @@ from dxbench.utils import DriftType
 # the package, and every path below used to be interpreted against the process
 # cwd -- which broke `import dxbench` from anywhere but the project root (e.g.
 # a notebook in scripts/, where a Jupyter kernel starts).
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+# When installed from PyPI there is no checkout around the package, so paths are
+# taken relative to the directory dxbench is run from.
+_CHECKOUT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = _CHECKOUT if (_CHECKOUT / "pyproject.toml").is_file() else Path.cwd()
 
 
 def resolve_project_path(path: Union[str, Path]) -> Path:

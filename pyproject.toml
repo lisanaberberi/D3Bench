@@ -1,29 +1,26 @@
 [build-system]
-requires = ["setuptools>=42", "wheel"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 
 [project]
-name = "dxbench"
-description = "Benchmark of open-source drift detection tools"
+name = "driftxbench"
+description = "DXBench: an extensible benchmark of open-source drift detection tools"
 authors = [
     { name = "Lisana Berberi", email = "lisana.berberi@kit.edu" },
-    { name = "Borja Esteban Sanchis" , email = "boressan@outlook.com"},
+    { name = "Borja Esteban Sanchis" , email = "borja.sanchis@kit.edu"},
 ]
-license = { text = "Apache License 2.0" }
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.12"
 keywords = ["data quality", "data distribution drift", "ML pipelines"]
 readme = "README.md"
 dynamic = ["version", "dependencies"]
 
 [project.optional-dependencies]
-full = [
-    "evidently~=0.7.21",
-    "nannyml~=0.13.0",
-    "alibi-detect[all]~=0.13.0",
-    "frouros~=0.9.0",
-    "river~=0.23.0",
-    "menelaus~=0.2.0",
-]
+# Kept so that `pip install -e ".[full]"` still works: the detection libraries
+# are imported at startup, so they are regular dependencies (requirements.txt).
+full = []
 
 
 [tool.setuptools.dynamic]
