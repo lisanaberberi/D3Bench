@@ -1,6 +1,6 @@
-# D3Bench: Benchmarking Open Source Tools for Dataset Drift Detection
+# DXBench: Benchmarking Open Source Tools for Dataset Drift Detection
 
-D3Bench compares open-source drift detection frameworks on common ground: the same
+DXBench compares open-source drift detection frameworks on common ground: the same
 data splits, the same monitored columns, and the same measurements, so that differences
 in the results are differences between *detectors* rather than between the ways they
 happen to be called.
